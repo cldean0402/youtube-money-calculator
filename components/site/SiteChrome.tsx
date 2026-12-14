@@ -1,8 +1,17 @@
+"use client";
+
+import { usePathname } from "next/navigation";
 import type { SiteConfig } from "../../lib/site-config";
 import { uiStringsFor } from "../../lib/ui-strings";
 import { Footer, Header } from "../Layout";
 
-type Props = { config: SiteConfig; pathname?: string; strings?: ReturnType<typeof uiStringsFor> };
+type Props = {
+  config: SiteConfig;
+  /** Accepted for callers that know the route; the nav reads the router's pathname itself. */
+  currentPath?: string;
+  pathname?: string;
+  strings?: ReturnType<typeof uiStringsFor>;
+};
 
 const isCurrent = (href: string, pathname?: string) => {
   if (href === "/") return pathname === "/" || pathname === undefined;
@@ -20,8 +29,9 @@ export function BrandMark({ src }: { src?: string }) {
 }
 
 /** One row: brand, the links close together, the menu on a phone. */
-export function SiteHeader({ config, pathname, strings: given }: Props) {
+export function SiteHeader({ config, currentPath, strings: given }: Props) {
   const strings = given ?? uiStringsFor(config.language);
+  const pathname = usePathname() ?? currentPath;
   const links = (config.nav ?? []);
   return (
     <>
