@@ -36,6 +36,12 @@
       ]
     },
     {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name.",
+      "items": []
+    },
+    {
       "id": "your-choices",
       "title": "Deleting your data",
       "body": "Write through the [contact page](/contact/) and quote a line of the message you want removed. It will be deleted from the message store, and you will get a short confirmation reply."

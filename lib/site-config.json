@@ -159,6 +159,10 @@
   {
     "label": "Calculator",
     "href": "/"
+  },
+  {
+    "label": "Contact",
+    "href": "/contact/"
   }
 ],
   "navGroups": [],
@@ -1073,7 +1077,7 @@
 },
   "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;700&display=swap"],
   "ogImage": "/images/shorts-creator-filming.png",
-  "brandLogo": "/brand/logo.svg",
+  "brandLogo": "/brand/logo.png",
   "footerGroups": [
   {
     "title": "Calculator",

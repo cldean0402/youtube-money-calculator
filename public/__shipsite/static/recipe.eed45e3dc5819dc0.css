@@ -1,0 +1,19 @@
+:root{--background:#F4B41A;--surface:#FFFFFF;--surface-alt:#FFF3CF;--text:#1A1A17;--text-muted:#5A4300;--accent:#0E5A3A;--on-accent:#FFFFFF;--line:#1A1A17;--radius:18px}
+html{background:var(--background)}
+body{color:var(--text);font-family:'Public Sans',system-ui,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:'Red Hat Display','Public Sans',sans-serif;letter-spacing:-0.01em;text-wrap:balance}
+p{text-wrap:pretty}
+.ss-tool{background:var(--surface);border-radius:var(--radius)}
+button.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:12px;font-weight:600;transition:background-color 150ms ease,transform 150ms ease}
+button.ss-primary:hover{background:#0A4530}
+button.ss-primary:active{background:#083826;transform:translateY(1px)}
+button.ss-primary:focus-visible{outline:3px solid var(--text);outline-offset:2px}
+button.ss-primary[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+input,select{border-radius:10px}
+input:hover,select:hover{border-color:var(--accent)}
+input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+a{color:var(--accent);text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--text);outline-offset:2px;border-radius:4px}
+.gap-bar__fill{transform-origin:left;animation:grow 400ms cubic-bezier(.2,.7,.2,1)}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.gap-bar__fill{animation:none}button.ss-primary{transition:none}}

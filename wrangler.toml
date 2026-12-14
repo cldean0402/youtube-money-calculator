@@ -1,4 +1,8 @@
 name = "youtube-money-calculator"
+
+d1_databases = [
+  { binding = "DB", database_name = "youtube-money-calculator-db", database_id = "b2e31893-dcf9-4d2f-8cef-c6ce2bbbaaf6" }
+]
 main = "worker.mjs"
 compatibility_date = "2026-07-01"
 compatibility_flags = ["nodejs_compat"]
@@ -23,6 +27,10 @@ NEXT_PUBLIC_SITE_URL = "https://prj-d4594ab7-6bd-youtube-money-c.shipsite-previe
 SHIPSITE_ENVIRONMENT = "production"
 
 [env.preview]
+d1_databases = [
+  { binding = "DB", database_name = "youtube-money-calculator-db", database_id = "b2e31893-dcf9-4d2f-8cef-c6ce2bbbaaf6" }
+]
+
 name = "youtube-money-calculator-preview"
 workers_dev = true
 
@@ -43,6 +51,10 @@ NEXT_PUBLIC_SITE_URL = "https://prj-d4594ab7-6bd-youtube-money-c.shipsite-previe
 SHIPSITE_ENVIRONMENT = "preview"
 
 [env.production]
+d1_databases = [
+  { binding = "DB", database_name = "youtube-money-calculator-db", database_id = "b2e31893-dcf9-4d2f-8cef-c6ce2bbbaaf6" }
+]
+
 name = "youtube-money-calculator"
 workers_dev = true
 
