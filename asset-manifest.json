@@ -1,0 +1,21 @@
+{
+  "available": [
+    "/images/shorts-creator-filming.png",
+    "/images/vision-manifest.json",
+    "/images/entities/rpm-finance.svg",
+    "/images/entities/rpm-technology.svg",
+    "/images/entities/rpm-health.svg",
+    "/images/entities/rpm-automotive.svg",
+    "/images/entities/rpm-travel.svg",
+    "/images/entities/rpm-beauty.svg",
+    "/images/entities/rpm-most-channels.svg",
+    "/images/entities/rpm-gaming-music.svg",
+    "/images/entities/goal-finance.svg",
+    "/images/entities/goal-technology.svg",
+    "/images/entities/goal-health.svg",
+    "/images/entities/goal-beauty.svg",
+    "/images/entities/goal-gaming.svg",
+    "/images/entities/goal-shorts.svg"
+  ],
+  "missing": []
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Terms of Use | Youtube Money Calculator",
+  "description": "The terms for using Youtube Money Calculator: figures are estimates, not YouTube's numbers, and the site is independent of YouTube and Google.",
+  "h1": "Terms of use",
+  "heroText": "By using Youtube Money Calculator you agree to the terms on this page. They are short because the site is simple: a free calculator that estimates earnings from figures you supply.",
+  "ctas": [
+    {
+      "label": "Use the calculator",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "estimates",
+      "title": "What the figures are",
+      "body": "Every result on this site is an estimate, worked out from the views, format, niche and audience country you enter and the rate ranges the page states. It is not a figure reported by YouTube.",
+      "items": [
+        {
+          "title": "They can be wrong",
+          "body": "Real income depends on advertiser demand, season and the actual CPM YouTube pays your channel, none of which a calculator can see."
+        },
+        {
+          "title": "They do not prove eligibility",
+          "body": "A high estimate says nothing about whether a channel has met the watch hours and subscriber thresholds for monetization."
+        }
+      ]
+    },
+    {
+      "id": "fair-use",
+      "title": "How you may use it",
+      "body": "You may use the calculator and its results for your own planning, including deciding what to film and what a sponsorship might be worth to you.",
+      "items": [
+        {
+          "title": "No resale",
+          "body": "Do not republish the site's rate tables or wording as your own product, or scrape the site automatically."
+        },
+        {
+          "title": "No decisions on this alone",
+          "body": "Do not treat an estimate as a guarantee of income, a valuation of a channel or professional financial advice."
+        }
+      ]
+    },
+    {
+      "id": "independence",
+      "title": "Who runs the site",
+      "body": "Youtube Money Calculator is an independent site run by its owner. It is not affiliated with, endorsed by or sponsored by YouTube or Google.",
+      "items": [
+        {
+          "title": "Names and marks",
+          "body": "YouTube is a trademark of its owner. It is named here only to describe what the calculator estimates."
+        }
+      ]
+    },
+    {
+      "id": "liability",
+      "title": "If something goes wrong",
+      "body": "The site is provided free of charge and as is. The owner is not liable for losses that follow from relying on an estimate, and may change or withdraw any part of the site at any time."
+    },
+    {
+      "id": "contact-about-terms",
+      "title": "Questions about these terms",
+      "body": "Ask through the [contact form](/contact/). How messages are stored is set out in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of use",
+    "description": "The terms for using Youtube Money Calculator.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Money Calculator",
+      "url": "https://site.example/"
+    },
+    "mainEntityOfPage": "https://site.example/terms/"
+  }
+}

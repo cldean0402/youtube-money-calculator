@@ -1,0 +1,52 @@
+{
+  "title": "Cookie Policy | Youtube Money Calculator",
+  "description": "Which cookies Youtube Money Calculator uses: none set by the site itself, no advertising cookies and no sign-in. Any that the hosting sets to serve the page is covered here.",
+  "h1": "Cookie policy",
+  "heroText": "Youtube Money Calculator sets no advertising or tracking cookies. The calculator needs none to work.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "none-from-the-calculator",
+      "title": "The calculator stores nothing",
+      "body": "The calculator does not use cookies or a login to remember you. It holds no engaged views, watch history or any other figure from your channel, because it never connects to one.",
+      "items": [
+        {
+          "title": "Each visit starts fresh",
+          "body": "Nothing from an earlier visit is carried over, because no cookie or account holds it."
+        }
+      ]
+    },
+    {
+      "id": "what-may-be-set",
+      "title": "What the hosting may set",
+      "body": "A cookie is a small file a website stores in your browser. This site places none of its own, so none is used to follow you across other websites.",
+      "items": [
+        {
+          "title": "Essential only",
+          "body": "Any cookie set comes from that layer alone. It carries nothing about your channel or your viewing."
+        },
+        {
+          "title": "Your message is not a cookie",
+          "body": "What you write in the contact form is kept in the site's message store instead, as the [privacy policy](/privacy/) describes."
+        }
+      ]
+    },
+    {
+      "id": "your-browser",
+      "title": "Managing cookies",
+      "body": "Your browser can show, block or delete cookies for this site at any time in its privacy settings. Blocking them does not stop the calculator working."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie policy",
+    "description": "Which cookies Youtube Money Calculator uses.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Money Calculator",
+      "url": "https://site.example/"
+    },
+    "mainEntityOfPage": "https://site.example/cookies/"
+  }
+}

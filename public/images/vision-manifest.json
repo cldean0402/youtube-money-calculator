@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-14T14:02:51.616Z",
+  "assets": {
+    "/images/shorts-creator-filming.png": {
+      "path": "/images/shorts-creator-filming.png",
+      "width": 732,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#9ca4a7",
+        "#a9b5b5",
+        "#b7b9b9",
+        "#a3a6a8",
+        "#98b5b4"
+      ],
+      "contentDescription": "A hand holding a smartphone mounted on a motorized handheld gimbal stabilizer, raised against a pale sky over a blurred outdoor background.",
+      "subjectTags": [
+        "smartphone",
+        "gimbal",
+        "hand",
+        "filming",
+        "outdoors",
+        "vertical-video"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 80,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-14T14:02:51.616Z",
+      "sourceEtag": "3c64015066b779136c679cb3be1bda8b"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-14T14:02:51.616Z"
+  }
+}

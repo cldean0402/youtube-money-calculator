@@ -1,0 +1,382 @@
+{
+  "title": "Youtube Money Calculator: Estimate Your Earnings",
+  "description": "Free YouTube money calculator: enter your views, niche and audience country to see a low-to-high ad revenue range and how many views your income goal needs.",
+  "h1": "Youtube Money Calculator",
+  "heroText": "Enter your views, pick your niche, your viewers' country and whether you post long videos or Shorts. You get a low-to-high estimate of your monthly ad revenue and the number of views your income goal still needs. It is free, needs no sign-up, and everything you type stays in your browser.",
+  "ctas": [
+    {
+      "label": "Calculate my earnings",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the estimate is built",
+      "body": "The calculator starts from the benchmark ad revenue per 1,000 views for your niche, adjusts it for where your viewers live, and applies it to the views you enter. Each step below shows the number that goes in and the number that comes out.",
+      "steps": [
+        {
+          "title": "Views times your niche rate",
+          "body": "Your views are multiplied by a low and a high YouTube RPM for your niche. 100,000 views in Technology, at $6 to $18 per 1,000 views, come to $600 to $1,800."
+        },
+        {
+          "title": "Your audience's country",
+          "body": "Advertisers pay far more to reach viewers in the United States, the United Kingdom, Canada and Australia than in most other markets. A US-heavy audience can earn four times what a globally mixed one earns on the same video ([Faceless](https://faceless.so/tools/youtube-money-calculator), read 14 Dec 2026)."
+        },
+        {
+          "title": "Long videos or Shorts",
+          "body": "Long videos earn from ads shown on the video page, and creators keep 55% of that ad revenue under YouTube's [revenue share](https://support.google.com/youtube/answer/72902?hl=en). Shorts are paid from a shared pool at a 45% share, so the same views are worth far less."
+        },
+        {
+          "title": "The gap to your goal",
+          "body": "Your monthly goal is divided by the low and the high rate. The result is the view count you need in the best and the worst case: a $2,000 goal in Technology needs 111,000 to 333,000 views a month."
+        }
+      ]
+    },
+    {
+      "id": "niche-rates",
+      "title": "Ad revenue per 1,000 views by niche",
+      "body": "These benchmarks come from [SponsorRadar](https://sponsorradar.com/youtube-money-calculator), read on 14 Dec 2026. RPM is the creator's ad revenue after YouTube's share; the sponsorship column is what brands pay for an integration, which this calculator does not count.",
+      "table": {
+        "caption": "Long-form RPM and sponsorship rates by niche, in US dollars per 1,000 views",
+        "columns": [
+          "Niche",
+          "Ad RPM",
+          "Sponsorship CPM"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Finance & Business",
+              "$12 to $35",
+              "$40 to $80"
+            ],
+            "status": "working",
+            "recordKey": "rpm-finance",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator"
+          },
+          {
+            "cells": [
+              "Technology",
+              "$6 to $18",
+              "$30 to $60"
+            ],
+            "status": "working",
+            "recordKey": "rpm-technology",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator"
+          },
+          {
+            "cells": [
+              "Health & Fitness",
+              "$5 to $12",
+              "$25 to $45"
+            ],
+            "status": "working",
+            "recordKey": "rpm-health",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator"
+          },
+          {
+            "cells": [
+              "Automotive",
+              "$4 to $10",
+              "$25 to $50"
+            ],
+            "status": "working",
+            "recordKey": "rpm-automotive",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator"
+          },
+          {
+            "cells": [
+              "Travel",
+              "$4 to $10",
+              "$20 to $40"
+            ],
+            "status": "working",
+            "recordKey": "rpm-travel",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator"
+          },
+          {
+            "cells": [
+              "Beauty & Fashion",
+              "$3 to $9",
+              "$20 to $40"
+            ],
+            "status": "working",
+            "recordKey": "rpm-beauty",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator"
+          },
+          {
+            "cells": [
+              "Most other channels, any niche",
+              "$2 to $12",
+              "not published"
+            ],
+            "status": "working",
+            "recordKey": "rpm-most-channels",
+            "evidenceRefs": [
+              "ev_065"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://faceless.so/tools/youtube-money-calculator"
+          },
+          {
+            "cells": [
+              "Gaming or Music",
+              "about $2",
+              "not published"
+            ],
+            "status": "working",
+            "recordKey": "rpm-gaming-music",
+            "evidenceRefs": [
+              "ev_065"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://faceless.so/tools/youtube-money-calculator"
+          }
+        ],
+        "lastCheckedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "shorts-payout",
+      "title": "What YouTube Shorts pay",
+      "body": "Shorts do not earn from ads placed on the clip itself. The money comes from a [Creator Pool](https://support.google.com/youtube/answer/12504220?hl=en) that YouTube fills each month with ad revenue from the Shorts feed.",
+      "items": [
+        {
+          "title": "Music takes its share first",
+          "body": "A Short with one licensed track sends half of its associated revenue to music partners. Two tracks send two thirds."
+        },
+        {
+          "title": "Your views decide your slice",
+          "body": "Your share of engaged views among monetised Shorts in each country sets your share of the pool."
+        },
+        {
+          "title": "You keep 45 percent",
+          "body": "The revenue share on Shorts is 45% of your allocation, whether or not your Short uses music."
+        },
+        {
+          "title": "YouTube's own example",
+          "body": "One million engaged views in a country with 100 million views and a $90,000 pool earn a 1% allocation, $900, then $405 after the share."
+        },
+        {
+          "title": "A new threshold from 1 February 2027",
+          "body": "To share in Shorts ad and Premium revenue for a month, a channel will need 10 million qualified Shorts views in the previous 90 days."
+        },
+        {
+          "title": "What that is per view",
+          "body": "Published estimates put Shorts at $0.04 to $0.15 per 1,000 views ([Faceless](https://faceless.so/tools/youtube-money-calculator), read 14 Dec 2026), so one million Shorts views make about $40 to $150."
+        }
+      ]
+    },
+    {
+      "id": "goal-gap",
+      "title": "Views you need for $1,000 a month",
+      "body": "The same income takes very different audiences depending on niche and format. Each row applies the rates above to that goal.",
+      "table": {
+        "caption": "Monthly views that make $1,000 from ads, low rate to high rate",
+        "columns": [
+          "Channel",
+          "Monthly views needed"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Finance & Business, long videos",
+              "29,000 to 83,000"
+            ],
+            "status": "working",
+            "recordKey": "goal-finance",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator"
+          },
+          {
+            "cells": [
+              "Technology, long videos",
+              "56,000 to 167,000"
+            ],
+            "status": "working",
+            "recordKey": "goal-technology",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator"
+          },
+          {
+            "cells": [
+              "Health & Fitness, long videos",
+              "83,000 to 200,000"
+            ],
+            "status": "working",
+            "recordKey": "goal-health",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator"
+          },
+          {
+            "cells": [
+              "Beauty & Fashion, long videos",
+              "111,000 to 333,000"
+            ],
+            "status": "working",
+            "recordKey": "goal-beauty",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator"
+          },
+          {
+            "cells": [
+              "Gaming, long videos",
+              "about 500,000"
+            ],
+            "status": "working",
+            "recordKey": "goal-gaming",
+            "evidenceRefs": [
+              "ev_065"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://faceless.so/tools/youtube-money-calculator"
+          },
+          {
+            "cells": [
+              "Shorts, any niche",
+              "6.7 million to 25 million"
+            ],
+            "status": "working",
+            "recordKey": "goal-shorts",
+            "evidenceRefs": [
+              "ev_065"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://faceless.so/tools/youtube-money-calculator"
+          }
+        ],
+        "lastCheckedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "limitations",
+      "title": "What this estimate leaves out",
+      "body": "The result is ad revenue from the YouTube Partner Program only, before tax. It is a planning range, not a figure from your AdSense account.",
+      "items": [
+        {
+          "title": "Other income is not counted",
+          "body": "Sponsorships, affiliate links, memberships, Super Thanks and merchandise often out-earn ads. None of them is in the result."
+        },
+        {
+          "title": "Your real rate may differ",
+          "body": "The niche range is a benchmark. Your RPM in YouTube Studio already reflects your own geography, ad load and season."
+        },
+        {
+          "title": "Monetisation is assumed",
+          "body": "The estimate assumes your channel is already in the partner program. Before that, views earn nothing from ads."
+        },
+        {
+          "title": "It does not look up other channels",
+          "body": "You estimate your own views only. The calculator does not report what another creator earns."
+        },
+        {
+          "title": "Your numbers stay with you",
+          "body": "The sum runs in your browser and what you type is not sent anywhere. Details are on the [Privacy](/privacy/) page."
+        },
+        {
+          "title": "An independent site",
+          "body": "Youtube Money Calculator is not affiliated with YouTube or Google. If a result looks wrong, [write to us](/contact/) with your inputs and the figure you expected."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Estimate your earnings now",
+      "body": "Scroll back up, enter your views and read your range and your goal gap."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much does one video make?",
+      "answer": "Per video, earnings are the video's monetised views times your rate per 1,000, so a single upload with 50,000 views in Technology lands near $300 to $900 from ads. One video rarely decides a monthly income: the channel's views across all uploads, and how fast a new video reaches them, set what a month pays."
+    },
+    {
+      "question": "What is the difference between RPM and CPM?",
+      "answer": "CPM is what an advertiser pays per 1,000 ad impressions. RPM is what reaches you per 1,000 views after YouTube's share and after the views that showed no ad. This calculator uses RPM, so its figures sit below any tool that quotes CPM as your income."
+    },
+    {
+      "question": "What does a channel need to join the YouTube Partner Program?",
+      "answer": "A channel needs 1,000 subscribers plus 4,000 valid public watch hours in the past 12 months, or 10 million valid public Shorts views in the past 90 days ([YouTube Help](https://support.google.com/youtube/answer/72851?hl=en)). It must also follow the monetisation policies and live in a country where the program is available."
+    },
+    {
+      "question": "When does YouTube pay?",
+      "answer": "Earnings are added to your balance once a month, around the 12th, and paid out by the 21st of the following month once the balance passes the payment threshold ([YouTube Help](https://support.google.com/youtube/answer/72902?hl=en)). Payments go to the bank account linked to your AdSense account."
+    },
+    {
+      "question": "Why is my result different from YouTube Studio?",
+      "answer": "Studio shows your real RPM, built from your own viewers, the ads they saw and the time of year. The calculator shows a niche benchmark range. When your Studio RPM sits inside the range, use that figure for a closer estimate."
+    },
+    {
+      "question": "Does the estimate include sponsorships?",
+      "answer": "No. Brand deals, affiliate links, memberships and merchandise are separate from ad revenue and are not in the result ([YouTube Help](https://support.google.com/youtube/answer/72902?hl=en))."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#tool",
+        "name": "Youtube Money Calculator",
+        "url": "https://site.example/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any web browser",
+        "description": "Free YouTube money calculator that estimates monthly ad revenue from your views, niche and audience country, for long videos and Shorts, and shows the views an income goal needs.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "Youtube Money Calculator",
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://site.example/#organization",
+          "name": "Youtube Money Calculator"
+        }
+      }
+    ]
+  }
+}

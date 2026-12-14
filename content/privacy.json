@@ -1,0 +1,61 @@
+{
+  "title": "Privacy Policy | Youtube Money Calculator",
+  "description": "What Youtube Money Calculator collects: the numbers you type into the calculator and the messages you send through the contact form. No account, no YouTube sign-in, no advertising.",
+  "h1": "Privacy policy",
+  "heroText": "Youtube Money Calculator is an independent site run by its owner. It has no accounts and no sign-in, and nothing you enter is tied to one. This page lists everything the site does with what you give it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-you-type",
+      "title": "The numbers you enter",
+      "body": "The calculator works from what you type: the format, the niche, the audience country you enter. These are plain figures, not personal details.",
+      "items": [
+        {
+          "title": "How they are used",
+          "body": "These figures feed the estimated earnings shown on the same page. They are not tied to a name, an address or a channel."
+        },
+        {
+          "title": "What they do not do",
+          "body": "They do not sign you up for anything, and the site has no newsletter."
+        }
+      ]
+    },
+    {
+      "id": "messages",
+      "title": "Messages you send",
+      "body": "The contact form stores what you write, together with the address you type into it, in the site's own message store so the owner can read and reply. This is the only place the site keeps anything you provide.",
+      "items": [
+        {
+          "title": "Who sees them",
+          "body": "Only the owner of the site. They are not sold, shared with advertisers or used to build a profile."
+        },
+        {
+          "title": "What to leave out",
+          "body": "Do not send passwords, identity documents or other people's details. A question about a result needs only the numbers you entered."
+        }
+      ]
+    },
+    {
+      "id": "your-choices",
+      "title": "Deleting your data",
+      "body": "Write through the [contact page](/contact/) and quote a line of the message you want removed. It will be deleted from the message store, and you will get a short confirmation reply."
+    },
+    {
+      "id": "other-pages",
+      "title": "Cookies and third parties",
+      "body": "This page covers what the site itself keeps. Cookies are described separately in the [cookie policy](/cookies/), and the site places no advertising cookies anywhere."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy policy",
+    "description": "What Youtube Money Calculator collects and keeps.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Money Calculator",
+      "url": "https://site.example/"
+    },
+    "mainEntityOfPage": "https://site.example/privacy/"
+  }
+}

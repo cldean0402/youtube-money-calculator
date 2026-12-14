@@ -1,0 +1,74 @@
+{
+  "title": "Contact Youtube Money Calculator | Send a correction or question",
+  "description": "Write to the owner of Youtube Money Calculator about a result that looks wrong, a missing niche or audience country, a privacy request, or anything else on the site.",
+  "h1": "Contact",
+  "heroText": "Use the form on this page to write to Youtube Money Calculator. Messages go to the owner of the site, who reads and answers them personally. Tell us what you were trying to work out and what the page showed you, and you will hear back within a few days.",
+  "ctas": [
+    {
+      "label": "Back to the earnings calculator",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages are about one of four things. Include the details listed with yours so it can be acted on without a round of questions.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Send the numbers you entered: views, long-form videos or Shorts, the niche and the audience country you picked. Then give the estimated earnings the page showed and what you expected instead."
+        },
+        {
+          "title": "A missing niche or country",
+          "body": "Name the niche or audience country the list does not have, and what you think its rate should be, if you know one."
+        },
+        {
+          "title": "A Shorts figure that seems off",
+          "body": "Say how many engaged views you entered and whether the music licensing cost in the result seems too high or too low for the track you had in mind."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Say what you want removed. If it is a message you sent, quote a line of it so it can be found."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What the site cannot help with",
+      "body": "The calculator gives estimated earnings from the numbers you type. It has no access to any channel, so some questions belong elsewhere.",
+      "items": [
+        {
+          "title": "Your real revenue",
+          "body": "Ad income actually paid is shown in YouTube Studio under your own sign-in. This site cannot look it up."
+        },
+        {
+          "title": "Monetization eligibility",
+          "body": "Questions about the watch hours, subscribers or review status of a channel go to YouTube's Help Center."
+        },
+        {
+          "title": "Sponsorships and brand deals",
+          "body": "The site does not broker deals, set rates or contact brands on your behalf."
+        }
+      ]
+    },
+    {
+      "id": "before-you-send",
+      "title": "Before you send",
+      "body": "Do not include your YouTube password or any sign-in code: nothing on this site needs them, and no answer will ever ask for one. What happens to your message afterwards is described in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact",
+    "description": "How to reach the owner of Youtube Money Calculator and what to include.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Money Calculator",
+      "url": "https://site.example/"
+    },
+    "mainEntityOfPage": "https://site.example/contact/"
+  }
+}
