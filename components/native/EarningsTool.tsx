@@ -117,7 +117,7 @@ export default function EarningsTool({ strings }: { strings: UiStrings }) {
           {state === "error" && viewsOk ? <p id="yp-goal-err" className="yp-hint yp-error">{strings.goalError}</p> : <p id="yp-goal-note" className="yp-hint">{strings.goalHint}</p>}
         </div>
       </div>
-      <button className="yp-btn yp-btn--primary yp-calculate" type="submit" data-demo-run="" aria-disabled={!ready || state === "working"} aria-busy={state === "working"}>
+      <button className="yp-btn yp-btn--primary yp-calculate" type="submit" data-demo-run="" data-jtbd-action="earnings-range" aria-disabled={!ready || state === "working"} aria-busy={state === "working"}>
         {state === "working" ? strings.calculating : ready ? strings.calculate : strings.calculateNeedViews}
       </button>
       <div className="yp-result" ref={resultRef} data-tool-output="" data-state={state} aria-live="polite">
