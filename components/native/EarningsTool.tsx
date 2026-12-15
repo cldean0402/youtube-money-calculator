@@ -235,7 +235,7 @@ export default function EarningsTool({ strings }: { strings: UiStrings }) {
                 e.preventDefault();
                 return;
               }
-              void runLookup();
+              void runLookupWith(url);
             }
           }}
         />
