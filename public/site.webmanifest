@@ -1,0 +1,16 @@
+{
+  "name": "Youtube Money Calculator",
+  "short_name": "Youtube Money Calculator",
+  "description": "Paste a YouTube video link or enter your daily views to get an honest earnings range by niche and country, with Shorts and long-form rates and a goal calculator.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f2f5f4",
+  "theme_color": "#f2f5f4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

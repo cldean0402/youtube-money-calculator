@@ -1,0 +1,33 @@
+{
+  "title": "Cookie Policy – Youtube Money Calculator",
+  "description": "Youtube Money Calculator runs its estimates without advertising cookies. Here is what may be set on your device and how to control it.",
+  "h1": "Cookie Policy",
+  "heroText": "This site runs without advertising or tracking cookies. You can use the calculator end to end with cookies blocked in your browser.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-is-set",
+      "title": "What may be set on your device",
+      "body": "The pages set nothing themselves. Everything the tool needs to work, from the video link you paste to the last [engaged views](/) estimate on screen, stays in your browser for the session and is not written to a cookie."
+    },
+    {
+      "id": "controlling-cookies",
+      "title": "Controlling cookies",
+      "body": "Your browser's settings control cookies for every site at once. Blocking cookies here costs you nothing: no preference is stored that a cookie would be needed to keep."
+    },
+    {
+      "id": "changes",
+      "title": "If this changes",
+      "body": "If the site ever introduces something that needs a cookie, this page will say so first, with the purpose named before the cookie is set. Questions go through the [contact form](/contact/), and the [privacy policy](/privacy/) covers the data around it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie Policy – Youtube Money Calculator",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Money Calculator"
+    }
+  }
+}

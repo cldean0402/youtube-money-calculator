@@ -1,0 +1,38 @@
+{
+  "title": "Privacy Policy – Youtube Money Calculator",
+  "description": "What Youtube Money Calculator reads when you paste a video link, what it never collects, and how messages through the contact form are handled.",
+  "h1": "Privacy Policy",
+  "heroText": "This page explains what happens to data when you use the calculator. The short version: the tool reads public YouTube data about the one video you link, and it needs no account from you.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-the-tool-reads",
+      "title": "What the tool reads",
+      "body": "When you paste a YouTube video link, the site fetches that video's public data from YouTube: view count, like count, video length, and the channel name. Nothing you would need to sign in to YouTube to see is read. Figures only YouTube shows the creator, such as exact [watch hours](/) or an [audience country](/) breakdown, are not part of what the tool reads, and they never enter the estimate."
+    },
+    {
+      "id": "what-is-stored",
+      "title": "What is stored",
+      "body": "The estimate itself is produced for the session and is not published anywhere. The site keeps no list of the links visitors paste."
+    },
+    {
+      "id": "contact-form",
+      "title": "Messages you send",
+      "body": "A message sent through the [contact form](/contact/) is kept so the owner can read and answer it. Include only what you want the owner to have. Ask for deletion in the same form and it is done."
+    },
+    {
+      "id": "third-parties",
+      "title": "Other parties",
+      "body": "The site links to YouTube, which has its own privacy policy. The pages here carry no advertising or analytics scripts of their own."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy – Youtube Money Calculator",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Money Calculator"
+    }
+  }
+}
