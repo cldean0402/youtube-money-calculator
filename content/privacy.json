@@ -1,0 +1,43 @@
+{
+  "title": "Privacy Policy — Youtube Money Calculator",
+  "description": "What Youtube Money Calculator stores: estimates run in your browser, lookups send only a video ID, and contact form messages are kept for the owner to answer.",
+  "h1": "Privacy Policy",
+  "heroText": "Youtube Money Calculator is built to need as little of your data as possible. This page says exactly what is collected, what never leaves your browser, and who to write to about it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-the-tool-sends",
+      "title": "What the calculator sends",
+      "body": "When you type views, a content niche or a revenue per mille assumption into the calculator, the estimate is computed in your browser and is not sent anywhere. If you paste a video link for an automatic lookup, the site sends only that video ID to its server, which asks YouTube's public data API for the video's public view and engagement figures. Your other inputs stay on your device."
+    },
+    {
+      "id": "messages-and-storage",
+      "title": "Messages and storage",
+      "body": "The contact form stores your message and the reply address you give so the owner can answer it, and for nothing else. The site keeps no advertising or profiling cookies; what stays in your browser is described on the [cookie page](/cookies/). Data is not sold, shared or used to build profiles. You can ask for a message to be deleted through the same [contact form](/contact/), and it is removed."
+    },
+    {
+      "id": "changes",
+      "title": "Changes",
+      "body": "If what the site collects ever changes, this page is updated first and the [terms of use](/terms/) keep describing how the estimates may be used. The current practice is the whole policy: estimates in your browser, a video ID for lookups, messages for replies."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the calculator store the numbers I enter?",
+      "answer": "No. Views, niche and revenue per mille inputs are computed in your browser and never sent to the site. Only a pasted video ID leaves your device, and only when you use an automatic lookup."
+    },
+    {
+      "question": "Who can read my contact form message?",
+      "answer": "The site's owner, who runs the site alone. The message is kept to answer you and can be deleted on request."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Money Calculator"
+    }
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "title": "YouTube Money Calculator – Free Earnings Estimator",
+  "description": "Paste a video link or enter your views to estimate daily, monthly and yearly YouTube earnings. Free, no sign-up, every rate sourced and dated.",
+  "h1": "YouTube Money Calculator",
+  "heroText": "This YouTube money calculator turns views into an earnings estimate in one screen: enter your daily views and content niche, and it returns estimated daily earnings plus monthly and yearly ranges, with every rate sourced and dated. It is free, needs no account, and runs in your browser — nothing you enter is uploaded. When automatic lookups aren't connected right now, enter your views below and the estimate runs the same.",
+  "ctas": [
+    {
+      "label": "Estimate my earnings",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Report a wrong result",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the estimate works",
+      "body": "Two inputs and one result range: the calculator asks for what only you know and does the rest of the math itself.",
+      "steps": [
+        {
+          "title": "Paste a video link",
+          "body": "Paste any public video or channel link. When the video-stats lookup is connected, the calculator reads the video's public view count for you. When automatic lookups aren't connected right now, enter your views below — the estimate runs the same either way."
+        },
+        {
+          "title": "Pick your niche and format",
+          "body": "Choose the content niche that matches your channel and whether the views come from long-form videos or Shorts. If you are not sure which niche fits, pick the closest one; the range is wide enough to cover it."
+        },
+        {
+          "title": "Read daily, monthly, yearly",
+          "body": "The result shows estimated daily earnings, then the month and the year at that pace, as a range rather than one number. The figures are what the views earn in advertising before YouTube's 45% share is taken off."
+        }
+      ],
+      "image": {
+        "src": "/images/shorts-creator-filming.png",
+        "alt": "A creator filming a vertical video with a phone on a gimbal",
+        "credit": "Ilyas Chabli via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/a-person-holding-an-osmo-mobile-with-cellphone-6545581/"
+      }
+    },
+    {
+      "id": "formula",
+      "title": "Views to money: the formula",
+      "body": "Every figure this calculator shows comes from one line of arithmetic, so you can check any result by hand.",
+      "items": [
+        {
+          "title": "The math",
+          "body": "Earnings = engaged views × RPM ÷ 1,000. RPM (revenue per mille) is what 1,000 views pay you after YouTube's cut; cost per mille (CPM) is what advertisers pay before it. YouTube keeps 45% of advertising revenue and the creator keeps 55%, a split Google no longer keeps secret."
+        },
+        {
+          "title": "The average rate",
+          "body": "At an average of $0.018 paid by advertisers per ad view — $18 per 1,000 views — a fully monetized video earns roughly $18 per 1,000 views before the split. Real channels land above or below that because of where their audience is and what they cover."
+        },
+        {
+          "title": "Worked example",
+          "body": "50,000 monthly views at a $4 RPM: 50,000 ÷ 1,000 × $4 = $200 a month, about $6.60 a day, $2,400 a year. Change one input and every figure moves with it."
+        }
+      ]
+    },
+    {
+      "id": "conversion-table",
+      "title": "Views per month to earnings",
+      "body": "A quick views-to-money reference at RPMs from $1 (broad, low-paying audiences) to $10 (high-paying niches and markets). Your own figure sits between the ends of each row.",
+      "table": {
+        "caption": "Monthly views converted to monthly ad earnings, before YouTube's 45% share",
+        "columns": [
+          "Views per month",
+          "Earnings at $1 RPM",
+          "Earnings at $5 RPM",
+          "Earnings at $10 RPM"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "10,000",
+              "$10",
+              "$50",
+              "$100"
+            ],
+            "status": "working",
+            "recordKey": "conv-10k",
+            "evidenceRefs": [
+              "ev_030"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.influencermarketinghub.com/youtube-money-calculator/"
+          },
+          {
+            "cells": [
+              "50,000",
+              "$50",
+              "$250",
+              "$500"
+            ],
+            "status": "working",
+            "recordKey": "conv-50k",
+            "evidenceRefs": [
+              "ev_030"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.influencermarketinghub.com/youtube-money-calculator/"
+          },
+          {
+            "cells": [
+              "100,000",
+              "$100",
+              "$500",
+              "$1,000"
+            ],
+            "status": "working",
+            "recordKey": "conv-100k",
+            "evidenceRefs": [
+              "ev_030"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.influencermarketinghub.com/youtube-money-calculator/"
+          },
+          {
+            "cells": [
+              "500,000",
+              "$500",
+              "$2,500",
+              "$5,000"
+            ],
+            "status": "working",
+            "recordKey": "conv-500k",
+            "evidenceRefs": [
+              "ev_030"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.influencermarketinghub.com/youtube-money-calculator/"
+          },
+          {
+            "cells": [
+              "1,000,000",
+              "$1,000",
+              "$5,000",
+              "$10,000"
+            ],
+            "status": "working",
+            "recordKey": "conv-1m",
+            "evidenceRefs": [
+              "ev_030"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.influencermarketinghub.com/youtube-money-calculator/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "earnings-factors",
+      "title": "What moves your rate",
+      "body": "The same view count can earn five times more on one channel than on another. These are the reasons, each one a lever you can read from your own channel data.",
+      "items": [
+        {
+          "title": "Audience location",
+          "body": "Advertisers bid far more for viewers in some markets than others. An analysis of over 3,000 YouTube channels found substantial CPM differences across countries, so two channels with identical view counts can sit at opposite ends of the table."
+        },
+        {
+          "title": "Content niche",
+          "body": "Your content niche sets which advertisers compete for your ad breaks. Finance, business and technology videos usually sell at higher rates than entertainment or vlogs at the same view count."
+        },
+        {
+          "title": "Seasonal advertising demand",
+          "body": "Ad budgets spike in the fourth quarter and dip in January, so the same video earns more in November than in February. Forecasts that ignore seasonal advertising demand overstate a quiet month and understate a strong one."
+        },
+        {
+          "title": "Engaged views",
+          "body": "YouTube calculates Shorts RPM from engaged views, not the public view counter, and a September 2026 study of 274 channels found Shorts RPM at just 3% to 14% of long-form RPM. Estimate Shorts and long-form separately or the number comes out wrong."
+        },
+        {
+          "title": "Monetization eligibility",
+          "body": "From February 1, 2027, YouTube requires 10 million qualified Shorts views in 90 days to receive monthly Shorts pool payouts, so a Shorts-heavy forecast should check eligibility first."
+        }
+      ]
+    },
+    {
+      "id": "methodology",
+      "title": "Where the numbers come from",
+      "body": "Every rate on this page traces to a published source with an observation date, so you can audit any figure instead of trusting it. If a result looks wrong for your channel, [tell us what you entered and what you expected](/contact/) and it gets checked.",
+      "items": [
+        {
+          "title": "Sources",
+          "body": "The revenue split and the $0.018 average come from [Influencer Marketing Hub's calculator write-up](https://www.influencermarketinghub.com/youtube-money-calculator/), read December 2026. The Shorts findings come from [a 274-channel RPM study](https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026) and [a 3,000-channel monetization analysis](https://air.io/en/air-data-findings/youtube-monetization-statistics-2026) by Air. The Shorts payout rule is from [YouTube's own monetization policies](https://support.google.com/youtube/answer/12504220)."
+        },
+        {
+          "title": "Last checked",
+          "body": "This page was checked on December 15, 2026. When a platform change moves a number, the date moves with it."
+        },
+        {
+          "title": "What this is not",
+          "body": "The result is an estimate, not a guarantee: it does not know your exact audience mix, your Premium income, or your sponsorships, so treat the range as a planning figure, not a payout promise."
+        },
+        {
+          "title": "Back to the tool",
+          "body": "Scroll back up, enter your views, and see your estimated daily earnings now."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "YouTube earnings FAQ",
+      "body": "Seven questions visitors ask that the sections above do not already answer."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much does YouTube pay per 1,000 views?",
+      "answer": "Advertisers pay about $0.018 per view on average — $18 per 1,000 ad views — and creators keep 55% of advertising revenue after YouTube's 45% share. Your real rate is your RPM, which depends on audience location and content niche, so most channels earn somewhere between $1 and $10 per 1,000 views."
+    },
+    {
+      "question": "How many views do I need to hit an income goal?",
+      "answer": "Divide your monthly income goal by your RPM, then multiply by 1,000. A $1,000-a-month goal at a $4 RPM needs about 250,000 views a month; at a $10 RPM it needs 100,000. The calculator above runs this backwards for you from your current view count."
+    },
+    {
+      "question": "Are Shorts views worth the same as long-form views?",
+      "answer": "No. A September 2026 study of 274 channels put Shorts RPM at 3% to 14% of long-form RPM, and YouTube computes Shorts revenue from engaged views rather than the public view count. Estimate the two formats separately."
+    },
+    {
+      "question": "Do the results show money before or after YouTube's cut?",
+      "answer": "Before. The figures are gross advertising earnings, and YouTube keeps 45% of advertising revenue before you are paid your 55%."
+    },
+    {
+      "question": "What happens to the views or link I enter?",
+      "answer": "The estimate runs in your browser and nothing you enter is uploaded or stored. The site also runs no advertising or tracking cookies — the [privacy policy](/privacy/) and [cookie notice](/cookies/) list everything it handles."
+    },
+    {
+      "question": "Is this YouTube's official calculator?",
+      "answer": "No. This is an independent site run by its owner, not affiliated with YouTube or Google, and its estimates are not payout statements. The [terms of use](/terms/) state the boundaries, and [contact](/contact/) is open if a result looks wrong."
+    },
+    {
+      "question": "Why does the result come as a range?",
+      "answer": "Because one rate cannot fit every channel: cost per mille moves with audience location, content niche and seasonal advertising demand. The range shows the honest spread instead of pretending to a precision the inputs do not have."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Youtube Money Calculator",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Organization",
+        "name": "Youtube Money Calculator",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Youtube Money Calculator",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much does YouTube pay per 1,000 views?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Advertisers pay about $0.018 per view on average — $18 per 1,000 ad views — and creators keep 55% of advertising revenue after YouTube's 45% share. Your real rate is your RPM, which depends on audience location and content niche, so most channels earn somewhere between $1 and $10 per 1,000 views."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many views do I need to hit an income goal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Divide your monthly income goal by your RPM, then multiply by 1,000. A $1,000-a-month goal at a $4 RPM needs about 250,000 views a month; at a $10 RPM it needs 100,000."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are Shorts views worth the same as long-form views?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A September 2026 study of 274 channels put Shorts RPM at 3% to 14% of long-form RPM, and YouTube computes Shorts revenue from engaged views rather than the public view count."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do the results show money before or after YouTube's cut?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Before. The figures are gross advertising earnings, and YouTube keeps 45% of advertising revenue before you are paid your 55%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to the views or link I enter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The estimate runs in your browser and nothing you enter is uploaded or stored. The site runs no advertising or tracking cookies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this YouTube's official calculator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. This is an independent site run by its owner, not affiliated with YouTube or Google, and its estimates are not payout statements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the result come as a range?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because cost per mille moves with audience location, content niche and seasonal advertising demand, the range shows the honest spread instead of a false precision."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

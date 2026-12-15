@@ -1,0 +1,59 @@
+{
+  "title": "Contact Youtube Money Calculator",
+  "description": "Write to the owner of Youtube Money Calculator about a wrong estimate, a missing feature or a privacy request. Use the message form on this page.",
+  "h1": "Contact Youtube Money Calculator",
+  "heroText": "This is an independent site run by its owner, not affiliated with YouTube or Google. The fastest way to reach it is the message form on this page; messages go straight to the owner's mailbox.",
+  "ctas": [
+    {
+      "label": "Send a message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "Most messages fall into one of three kinds. Pick yours and include what is listed, so the answer can be useful on the first reply.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the views, average engagement rate, audience location and content niche you entered, the estimate you got, and the figure you expected. The estimate is a range from a revenue per mille assumption, so a concrete example shows whether the assumption or the tool needs adjusting."
+        },
+        {
+          "title": "A feature or a fix",
+          "body": "Say what you tried to do and what happened instead. If a lookup failed, include the video link. Suggestions that several visitors repeat get built first."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Say what you want removed and what you entered. The [privacy policy](/privacy/) lists what the site keeps; requests are answered as soon as they are read."
+        }
+      ]
+    },
+    {
+      "id": "what-the-site-cannot-help-with",
+      "title": "What this site cannot help with",
+      "body": "The calculator estimates YouTube earnings from views and a revenue per mille range. It is not YouTube support, it cannot see anyone's YouTube Studio revenue reports, and it cannot confirm monetization eligibility for a channel or change an actual payout. For questions about your own account or payments, contact YouTube directly."
+    },
+    {
+      "id": "what-to-expect",
+      "title": "What to expect",
+      "body": "Messages are read by one person, usually within a few days. If you are writing about a wrong result, the worked example in your message is what speeds up the answer. You can go back to the [YouTube money calculator](/) at any time; your estimate runs in your browser and nothing you type is sent unless you choose an automatic lookup.",
+      "image": {
+        "src": "/images/shorts-creator-filming.png",
+        "alt": "A creator filming with a phone on a gimbal, the kind of short-form work the calculator's Shorts estimates cover",
+        "credit": "Ilyas Chabli via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/a-person-holding-an-osmo-mobile-with-cellphone-6545581/"
+      }
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Youtube Money Calculator",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Money Calculator"
+    }
+  }
+}

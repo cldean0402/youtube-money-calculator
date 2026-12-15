@@ -1,0 +1,44 @@
+{
+  "title": "Terms of Use — Youtube Money Calculator",
+  "description": "Terms for using Youtube Money Calculator: estimates are illustrative ranges, not payout statements, and the site is independent of YouTube and Google.",
+  "h1": "Terms of Use",
+  "heroText": "Youtube Money Calculator gives illustrative estimates of what YouTube views might earn. These terms set out what the estimates are, what they are not, and the rules for using the site.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "estimates-are-not-payouts",
+      "title": "Estimates are not payouts",
+      "body": "Every figure the tool returns, for long-form video or for YouTube Shorts earnings, is a range derived from a revenue per mille assumption you choose or the tool suggests. Actual income depends on monetization eligibility, the ads shown, season and the terms between a creator and YouTube. The site's estimates are not payout statements and no figure on this site is an official YouTube number."
+    },
+    {
+      "id": "independence",
+      "title": "Independence and trademarks",
+      "body": "This is an independent site run by its owner, not affiliated with YouTube or Google, and its estimates are not payout statements. YouTube is a trademark of Google LLC, used here descriptively to name the platform the estimates concern. Competitor figures quoted on comparison pages, such as the plans listed by [vidIQ](https://vidiq.com/plans/) as of 14 December 2026, are read from those companies' own pages and credited there."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the site as it is offered: run estimates, read the guides, and do not attempt to disrupt the service, scrape it at scale or present its ranges as official data. The tool is provided as is, without warranty; the owner is not liable for decisions made on the basis of an estimate."
+    },
+    {
+      "id": "contact-and-related-policies",
+      "title": "Related policies",
+      "body": "Data handling is described in the [privacy policy](/privacy/), and questions or correction requests go through the [contact form](/contact/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I publish the estimates on my own site or video?",
+      "answer": "Yes, with a credit and a note that they are estimates from this calculator, not official figures. Commercial use of the ranges is allowed under the same condition."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Money Calculator"
+    }
+  }
+}

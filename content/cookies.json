@@ -1,0 +1,28 @@
+{
+  "title": "Cookies — Youtube Money Calculator",
+  "description": "Youtube Money Calculator sets no advertising or tracking cookies. This page lists what your browser keeps for the tool and how to clear it.",
+  "h1": "Cookies",
+  "heroText": "Youtube Money Calculator runs no advertising cookies and no tracking pixels. What your browser keeps is limited to what the calculator needs to work.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-the-site-keeps",
+      "title": "What the site keeps in your browser",
+      "body": "The calculator may keep your last inputs, such as views, an average engagement rate assumption and a content niche, in your browser's local storage so a repeat visit starts where you left off. This stays on your device, is never sent to the server, and disappears when you clear site data in your browser settings."
+    },
+    {
+      "id": "what-the-site-does-not-use",
+      "title": "What the site does not use",
+      "body": "No advertising cookies, no cross-site trackers, no social media pixels, and no consent banner to click through, because there is nothing to consent to. If that ever changes, this page and the [privacy policy](/privacy/) are updated first. A question about storage can go through the [contact form](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookies",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Money Calculator"
+    }
+  }
+}

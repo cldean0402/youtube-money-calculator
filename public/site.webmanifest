@@ -1,0 +1,16 @@
+{
+  "name": "Youtube Money Calculator",
+  "short_name": "Youtube Money Calculator",
+  "description": "Paste a YouTube video link or enter your views to estimate daily, monthly and yearly earnings in your currency. Free, no sign-up, every RPM number sourced and dated.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0f2e2a",
+  "theme_color": "#0f2e2a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
