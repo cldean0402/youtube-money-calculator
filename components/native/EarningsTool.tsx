@@ -43,6 +43,18 @@ type Meta = {
 
 type Reason = "invalid_link" | "not_found" | "rate_limited" | "not_connected" | "blocked" | "server";
 
+/** The demo example: bundled stats so the sample still works when the YouTube lookup is not connected. */
+const SAMPLE_ID = "dQw4w9WgXcQ";
+const SAMPLE_STATS: Stats = {
+  video_id: SAMPLE_ID,
+  title: "Rick Astley - Never Gonna Give You Up (Official Video)",
+  channel: "Rick Astley",
+  views: 1600000000,
+  likes: 18000000,
+  duration_seconds: 213,
+  is_short: false,
+};
+
 const smallUsd = (v: number) => (v > 0 && v < 1 ? `$${v.toFixed(2)}` : formatUsd(v));
 const fill = (template: string, low: string, high: string) =>
   template.replace("{low}", low).replace("{high}", high);
@@ -135,6 +147,18 @@ export default function EarningsTool({ strings }: { strings: UiStrings }) {
       track("task_complete", {});
       return true;
     }
+    if (status === 503 && id === SAMPLE_ID) {
+      // The demo example keeps working without the connected lookup: its stats are bundled.
+      const isShort = Boolean(SAMPLE_STATS.is_short);
+      const niche = detectNiche(`${SAMPLE_STATS.title} ${SAMPLE_STATS.channel ?? ""}`);
+      const rate = estimateRange(SAMPLE_STATS.views, niche, isShort);
+      const format = isShort ? strings.formatWordShort : strings.formatWordLong;
+      setMetaFor(SAMPLE_STATS.title, SAMPLE_STATS.channel ?? "", SAMPLE_STATS.views, SAMPLE_STATS.likes ?? 0, SAMPLE_STATS.duration_seconds, niche.name, format, false);
+      setResult(buildResult(SAMPLE_STATS.views, rate, isShort));
+      setState("success");
+      track("task_complete", {});
+      return true;
+    }
     const map: Record<number, [string, Reason, boolean]> = {
       400: [strings.errInvalid, "invalid_link", false],
       404: [strings.errGeneric, "not_found", true],
@@ -205,7 +229,7 @@ export default function EarningsTool({ strings }: { strings: UiStrings }) {
   };
 
   const useExample = () => {
-    setUrl("https://www.youtube.com/watch?v=jNQXAC9IVRw");
+    setUrl(`https://www.youtube.com/watch?v=${SAMPLE_ID}`);
     viewsRef.current?.blur();
   };
 
