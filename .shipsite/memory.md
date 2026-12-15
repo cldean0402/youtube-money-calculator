@@ -17,7 +17,7 @@ _(none yet)_
 - 2026-12-15 · Maker chose build: No source change is needed — all fixes (EarningsTool runLookup, backend/video-stats.mjs secret name, 404 header contrast, /contact #what-to-write anchor) are ve — why: The build-check failure is not a product defect: the full shipsite-check passes on the working copy and every fix is committed. The failure is purely git plumbing — a stray manual push (turn 1) left the remote task branch at 6fd18c8, a desc (from run_1e123de9-43f)
 
 ## Open issues
-_(none yet)_
+- 2026-12-15 · QA keeps finding: route-1:jtbd-e2e-failed:estimate:yt-earnings-estimator:tool_primary_action_wait_failed:surface=present,state=idle,action=missing;visibility=visible:Waiting failed: 5000ms exceeded — fix: add data-jtbd-a — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_84a99e71-f98-infra-qa)
 
 ## Lessons
 - 2026-12-15 · 首屏工具卡与页眉：工具卡必须 width:100%、max-width:760px、margin-inline:auto，内部子项 min-width:0、主按钮 flex-shrink:0；手机端页眉用套件抽屉组件，绝不允许 390px 横向滚动；分隔用色阶不用细线；select 要有 hover/focus/active 三态；结果入场用 rise/grow 动效并带 reduced-motion 回退——全部已写入 visual_ — why: 本站 2026-12-15 渲染实测：手机 390px 横向溢出 34px、页眉叠字且手机无导航入口、3 条 hairline 告警、两个 select 无 hover 态、结果无入场动效；上轮还有工具卡塌成 50px 竖条的教训。 (from run_298dee22-af1-design)

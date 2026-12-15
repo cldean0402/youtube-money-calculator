@@ -224,7 +224,7 @@ export default function EarningsTool({ strings }: { strings: UiStrings }) {
         <input
           id="video-link"
           type="url"
-          name="video_url"
+          name="video_id"
           placeholder={strings.videoUrlPlaceholder}
           aria-label={strings.videoUrlLabel}
           value={url}
@@ -244,6 +244,7 @@ export default function EarningsTool({ strings }: { strings: UiStrings }) {
           id="estimate-btn"
           className="ss-primary"
           data-demo-run
+          data-jtbd-action="estimate"
           onClick={() => {
             if (url.trim() === "") {
               document.getElementById("video-link")?.focus();
