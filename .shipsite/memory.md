@@ -11,10 +11,10 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 _(none yet)_
 
 ## Never do
-_(none yet)_
+- 2026-12-15 · Never push manually to the round's shipsite/<run> branch (not even a helpful "fix" commit): run_build_check always parents its checked commit on the run's version commit, so any manual push onto that branch makes every l — why: Run 1e123de9: a manual push of 6fd18c8 in turn 1 blocked checks bc2–bc28+ ("tip of your current branch is behind"); verified bc28's parent is 1267d72 while remote tip was 6fd18c8; github_api DELETE/PATCH on the ref refused as non-fast-forward. (from run_1e123de9-43f)
 
 ## Product decisions
-_(none yet)_
+- 2026-12-15 · Maker chose build: No source change is needed — all fixes (EarningsTool runLookup, backend/video-stats.mjs secret name, 404 header contrast, /contact #what-to-write anchor) are ve — why: The build-check failure is not a product defect: the full shipsite-check passes on the working copy and every fix is committed. The failure is purely git plumbing — a stray manual push (turn 1) left the remote task branch at 6fd18c8, a desc (from run_1e123de9-43f)
 
 ## Open issues
 _(none yet)_
