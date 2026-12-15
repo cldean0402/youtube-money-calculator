@@ -8,7 +8,7 @@ import { DataTable, ItemList, Paragraphs, Rich } from "../site/parts";
 /** Cookies: a short page. Its policy in full width, then each cookie as a labelled row. */
 export default function CookiesPage({ content, config }: { content: PageContent; config: SiteConfig }) {
   const strings = uiStringsFor(config.language || "en");
-  const back = content.ctas[0]?.label ?? strings.calculate;
+  const back = content.ctas[0]?.label ?? strings.estimateAnother;
   return (
     <>
       <SiteHeader config={config} pathname="/cookies/" strings={strings} />
@@ -20,13 +20,13 @@ export default function CookiesPage({ content, config }: { content: PageContent;
           </div>
         </header>
         {content.sections.map((s) => (
-          <Section key={s.id} id={s.id} title={s.title} className={`yp-section yp-cookies yp-${s.id}`}>
+          <Section key={s.id} id={s.id} title={s.title}>
             {s.body ? <Paragraphs body={s.body} /> : null}
             {s.items ? <ItemList items={s.items} cards /> : null}
             {s.table ? <DataTable table={s.table} checkedLabel={strings.checkedOn} sourcesNote={strings.sourcesNote} /> : null}
           </Section>
         ))}
-        <Section id="calculator-link" title={back} className="yp-section yp-closing">
+        <Section id="calculator-link" title={back} className="yp-closing">
           <a className="yp-btn yp-btn--primary" href="/#calculator">{back}</a>
         </Section>
       </main>

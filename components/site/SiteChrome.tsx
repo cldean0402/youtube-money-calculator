@@ -22,8 +22,9 @@ export function BrandMark({ src }: { src?: string }) {
   if (src) return <img src={src} alt="" width="30" height="30" />;
   return (
     <svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30" fill="none">
-      <rect x="1" y="1" width="28" height="28" rx="7" fill="#0e5a3a" />
-      <path d="M12 9.5v11l9-5.5-9-5.5z" fill="#f4b41a" />
+      <circle cx="14" cy="15" r="10.5" stroke="#F0A41C" strokeWidth="3.5" />
+      <rect x="15.4" y="13.5" width="8.2" height="3" rx="1.5" fill="#F0A41C" />
+      <path d="M7 15h4.4" stroke="#F0A41C" strokeWidth="2" strokeLinecap="round" />
     </svg>
   );
 }
@@ -67,7 +68,7 @@ export function SiteFooter({ config }: Props) {
         <p>{config.description}</p>
       </div>
       {groups.map((g) => (
-        <div className="yp-footer-col" key={g.title}>
+        <div key={g.title}>
           <h2>{g.title}</h2>
           <ul>
             {g.links.map((l) => (

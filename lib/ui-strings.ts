@@ -1,81 +1,81 @@
-// The words the site's own code writes. Page copy lives in content/*.json.
+// Every word the site's own code writes for a visitor, by key: chrome, the
+// calculator's labels and states, the contact form, and the reading aids.
+// Pages pass uiStringsFor(language) to client tools as props; client code
+// never imports site config.
 const primary = {
+  // Chrome
   skipToContent: "Skip to content",
   openMenu: "Open menu",
-  // chrome
   footerTitle: "Youtube Money Calculator",
-  // calculator: labels
+
+  // Calculator: the paste-a-link path
   toolLabel: "Earnings calculator",
-  viewsLabel: "Your monthly views",
-  viewsPlaceholder: "e.g. 100000",
-  presetsLabel: "Or start from",
-  formatLabel: "What you post",
-  formatLong: "Long videos",
+  videoUrlLabel: "YouTube video link",
+  videoUrlPlaceholder: "Paste a YouTube video link",
+  estimate: "Estimate video",
+  estimateNotReady: "Paste a link first",
+  exampleLabel: "Try an example video",
+  privacyHint: "We read the video's public stats only — views, likes, length. Free, no sign-up.",
+  workingLabel: "Reading the video",
+  dataFromYouTube: "Data from YouTube",
+  rangeLabel: "Estimated earnings range",
+  rangeAria: "Estimated earnings from {low} to {high} dollars",
+  rangeTo: "to",
+  per1k: "That's {low} to {high} per 1,000 views. Actual RPM depends on your audience's countries and monetized views.",
+  seeHow: "See how this is worked out",
+  scaleZero: "$0",
+  viewsUnit: "views",
+  formatWordShort: "Short",
+  formatWordLong: "long-form",
+  metaLikes: "likes",
+  goalLabel: "Planning an income goal?",
+  goalPlaceholder: "1000",
+  goalUnit: "$ a month",
+  goalResult: "About {low} views a month at this video's rate.",
+
+  // Calculator: errors and the manual fallback
+  errInvalid: "That doesn't look like a YouTube video link. Paste one like https://www.youtube.com/watch?v=… or https://youtu.be/…",
+  errGeneric: "We couldn't read that video — it may be private, removed or region-locked. Check the link, or enter your views below.",
+  errRateLimited: "Too many automatic lookups from your connection today. Enter your views below — the estimate runs the same.",
+  errUnavailable: "Automatic lookups aren't connected right now. Enter your views below — the estimate runs the same.",
+  errBlocked: "YouTube blocked the automatic read for that video just now. Enter your views below — the estimate runs the same.",
+  errServer: "The lookup didn't answer. Try again, or enter your views below.",
+  enterViewsManually: "Enter your views manually",
+  viewsLabel: "Views",
+  viewsPlaceholder: "50000",
+  nicheLabel: "Niche",
+  formatLabel: "Format",
+  formatLong: "Long-form",
   formatShorts: "Shorts",
-  nicheLabel: "Your niche",
-  audienceLabel: "Where your viewers are",
-  audienceUS: "Mostly US, UK, Canada and Australia",
-  audienceGlobal: "A globally mixed audience",
-  goalLabel: "Monthly income goal",
-  goalPlaceholder: "e.g. 2000",
-  goalHint: "Optional. US dollars a month.",
-  // calculator: states
-  viewsError: "Enter your monthly views as a number above zero.",
-  goalError: "Enter a goal above $0 or leave it empty.",
-  calculate: "Calculate my earnings",
-  calculateNeedViews: "Enter your views first",
-  calculating: "Calculating your range",
-  // calculator: result
-  resultTitle: "Your estimated earnings",
-  aMonth: "a month",
-  afterShare: "after YouTube's share; sponsorships not included",
-  perDay: "Per day",
-  perYear: "Per year",
-  perThousand: "Per 1,000 views",
-  viewsNeededTitle: "Views for your goal",
-  goalNeeded: "{low} to {high} views a month would earn {goal}.",
-  goalMore: "That is {more} more than you have now.",
-  goalLess: "You already have {more} more than the low end needs.",
-  goalFlag: "{goal} goal",
-  rangeBarLabel: "Estimated range from {low} to {high} a month. Your {goal} goal sits {where}.",
-  goalWithin: "inside this range",
-  goalBeyond: "above this range",
-  goalBelow: "below this range",
-  // contact form
-  nameLabel: "Your name",
-  emailLabel: "Email for the reply",
-  messageLabel: "Your message",
-  send: "Send message",
-  sending: "Sending your message",
-  contactSent: "Your message was sent. Thank you.",
-  contactError: "Your message was not sent. Please try again in a moment.",
-  contactInvalidEmail: "Enter an email address we can reply to.",
-  contactInvalidMessage: "Write a message before sending.",
-  contactInvalidName: "Enter your name.",
+  manualViewsError: "Enter your views as a number above zero.",
+
+  // Contact form
   contactFormLabel: "Contact form",
-  contactFormTitle: "Send a message",
-  contactRateLimited: "Several messages were sent from this connection in the last hour. Please try again later.",
+  contactFormTitle: "Write to the owner",
+  nameLabel: "Name",
+  emailLabel: "Email",
+  messageLabel: "Message",
+  send: "Send message",
+  sending: "Sending…",
+  contactSent: "Your message is stored. The owner reads every message and replies by email.",
+  contactError: "The message could not be stored. Please try again.",
+  contactRateLimited: "Too many messages from your connection today. Please try again tomorrow.",
+  contactInvalidName: "Enter your name.",
+  contactInvalidEmail: "Enter an email address we can reply to.",
+  contactInvalidMessage: "Write a message first.",
+  contactPrivacyNote: "Kept only so the owner can read and answer it. Ask for deletion in the same form.",
+
+  // Reading aids and the closing action
+  onThisPage: "On this page",
   checkedOn: "Read on",
   sourcesNote: "The links above name the sources.",
-  onThisPage: "On this page",
-  contactPrivacyNote: "Stored only so the owner can read and reply.",
-} satisfies Record<string, string>;
+  estimateAnother: "Estimate another video",
+  closingLine: "Load another video and the same math runs on its own numbers.",
+  faqTitle: "Frequently asked questions",
+};
 
-export type UiStringKey = keyof typeof primary;
-export type UiStrings = Record<UiStringKey, string>;
+export type UiStrings = typeof primary;
 
-const translations: Record<string, Partial<UiStrings>> = {};
-
-export function uiStringsFor(language: string): UiStrings {
-  const code = (language || "").trim().toLowerCase();
-  const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
-  return { ...primary, ...own } as UiStrings;
-}
-
-export function formatMessage(template: string, values: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
-}
-
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
+export function uiStringsFor(_language: string | undefined): UiStrings {
+  return primary;
 }

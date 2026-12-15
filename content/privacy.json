@@ -24,6 +24,11 @@
       "id": "third-parties",
       "title": "Other parties",
       "body": "The site links to YouTube, which has its own privacy policy. The pages here carry no advertising or analytics scripts of their own."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {

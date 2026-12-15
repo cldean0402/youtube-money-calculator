@@ -17,7 +17,7 @@ export default function ContactPage({ content, config }: { content: PageContent;
       <main id="main">
         <header className="yp-contact-head ss-lines">
           <div className="ss-container yp-contact-grid">
-            <div className="yp-contact-intro">
+            <div>
               <h1>{content.h1}</h1>
               <p className="yp-lead"><Rich text={content.heroText} /></p>
               {first ? (
@@ -34,13 +34,13 @@ export default function ContactPage({ content, config }: { content: PageContent;
           </div>
         </header>
         {rest.map((s) => (
-          <Section key={s.id} id={s.id} title={s.title} className="yp-section">
+          <Section key={s.id} id={s.id} title={s.title}>
             {s.body ? <Paragraphs body={s.body} /> : null}
             {s.items ? <ItemList items={s.items} /> : null}
           </Section>
         ))}
-        <Section id="calculator-link" title={content.ctas[0]?.label ?? strings.calculate} className="yp-section yp-closing">
-          <a className="yp-btn yp-btn--primary" href="/#calculator">{content.ctas[0]?.label ?? strings.calculate}</a>
+        <Section id="calculator-link" title={strings.estimateAnother} className="yp-closing">
+          <a className="yp-btn yp-btn--primary" href="/#calculator">{strings.estimate}</a>
         </Section>
       </main>
       <SiteFooter config={config} strings={strings} />

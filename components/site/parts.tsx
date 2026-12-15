@@ -64,7 +64,7 @@ export function DataTable({ table, checkedLabel, sourcesNote }: { table: TableDa
         </thead>
         <tbody>
           {table.rows.map((row, i) => (
-            <tr key={i}>{row.cells.map((cell, j) => j === 0 ? <th key={j} scope="row">{cell}</th> : <td key={j}>{cell}</td>)}</tr>
+            <tr key={i}>{row.cells.map((cell, j) => j === 0 ? <th key={j} scope="row">{row.sourceUrl ? <a href={row.sourceUrl} target="_blank" rel="noopener noreferrer">{cell}</a> : cell}</th> : <td key={j}>{cell}</td>)}</tr>
           ))}
         </tbody>
       </table>

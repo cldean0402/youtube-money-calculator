@@ -157,6 +157,7 @@ export function cacheControlFor(pathname, status) {
 }
 
 import { handleContact, handleEvents } from "./backend/contact.mjs";
+import { handleVideoStats } from "./backend/video-stats.mjs";
 
 export default {
   async fetch(request, env) {
@@ -165,6 +166,7 @@ export default {
     const requestUrl = new URL(request.url);
     if (requestUrl.pathname === "/api/_site/contact") return handleContact(request, env);
     if (requestUrl.pathname === "/api/_site/events" && request.method === "POST") return handleEvents();
+    if (requestUrl.pathname === "/api/video/stats") return handleVideoStats(request, env);
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

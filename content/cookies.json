@@ -1,33 +1,25 @@
 {
-  "title": "Cookie Policy – Youtube Money Calculator",
-  "description": "Youtube Money Calculator runs its estimates without advertising cookies. Here is what may be set on your device and how to control it.",
+  "title": "Cookie Policy — Youtube Money Calculator",
+  "description": "Cookie Policy for Youtube Money Calculator: data practices, commitments, and how to reach the operator.",
   "h1": "Cookie Policy",
-  "heroText": "This site runs without advertising or tracking cookies. You can use the calculator end to end with cookies blocked in your browser.",
+  "heroText": "This page states the cookie policy for Youtube Money Calculator. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "what-is-set",
-      "title": "What may be set on your device",
-      "body": "The pages set nothing themselves. Everything the tool needs to work, from the video link you paste to the last [engaged views](/) estimate on screen, stays in your browser for the session and is not written to a cookie."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "controlling-cookies",
-      "title": "Controlling cookies",
-      "body": "Your browser's settings control cookies for every site at once. Blocking cookies here costs you nothing: no preference is stored that a cookie would be needed to keep."
-    },
-    {
-      "id": "changes",
-      "title": "If this changes",
-      "body": "If the site ever introduces something that needs a cookie, this page will say so first, with the purpose named before the cookie is set. Questions go through the [contact form](/contact/), and the [privacy policy](/privacy/) covers the data around it."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Cookie Policy – Youtube Money Calculator",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Youtube Money Calculator"
-    }
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-15"
   }
 }
