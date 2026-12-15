@@ -244,6 +244,7 @@ export default function EarningsTool({ strings }: { strings: UiStrings }) {
           id="estimate-btn"
           className="ss-primary"
           data-demo-run
+          data-jtbd-action="estimate"
           onClick={() => {
             if (url.trim() === "") {
               document.getElementById("video-link")?.focus();

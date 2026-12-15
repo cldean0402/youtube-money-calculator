@@ -20,4 +20,5 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
+- 2026-12-15 · A stale remote ref on an old run's shipsite/<run> branch cannot be cleared (git push --delete, github_api DELETE and force PATCH are all refused as non-fast-forward on task branches) — but it never blocks a later run: ea — why: Run 1e123de9's branch sat at stray commit 6fd18c8 blocking that run's checks; every clearing attempt was refused by platform tooling; run 36dda19e's check passed on its own branch at d0baf75 without touching it. (from run_36dda19e-ef5)
 - 2026-12-14 · 首页首屏草稿里，工具卡若只靠内容撑宽会被布局套件收成约 50px 的竖条，主按钮落到首屏之外。 — why: 本站首次渲染实测：按钮在 1440×900 下排到 2590px、手机上 2572px。修正已写进契约：工具卡占满首屏容器、最宽 720px 居中，内部子项 min-width: 0。下次建首页先量主按钮在首屏内，再改别的。 (from run_9cfb64e2-35e-design)
