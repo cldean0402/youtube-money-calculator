@@ -66,7 +66,7 @@ export default function LegalPage({ route, content, config }: Props) {
                 return (
                   <section key={s.id} id={s.id}>
                     <h2>{s.title}</h2>
-                    {s.body ? <Rich text={s.body} /> : null}
+                    {s.body ? <p><Rich text={s.body} /></p> : null}
                     {s.items ? <ItemList items={s.items} /> : null}
                     {s.table ? (
                       <DataTable table={s.table} checkedLabel={strings.checkedOn} sourcesNote={strings.sourcesNote} />

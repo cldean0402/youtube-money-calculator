@@ -22,6 +22,11 @@
   --accent-hover: #e09610;
   --accent-press: #c98507;
   --accent-ink-on-surface: #8a5b06; /* amber-dark: link ink on white surfaces (5.1:1 on white) */
+  /* Canonical aliases for the kit: non-literal, so each ink always follows the ground that paints. */
+  --text: var(--text-on-background);
+  --text-muted: var(--muted);
+  --accent-ink: var(--accent-ink-on-surface);
+  --secondary-ink: var(--muted);
   --secondary: #163b36;  /* the pine tone step: footer band, drawers, sent states */
   --tone: #e9eeec;       /* light tone inside white cards: table head, bar tracks */
   --hero-text: #ffffff;  /* headlines on the pine ground */
@@ -48,7 +53,7 @@ main a:not([class]):hover { color: var(--accent-hover); text-decoration-thicknes
 /* Chrome: quiet on the pine ground; the amber brand mark is the one colour on the bar. */
 .ss-header { background: var(--background); }
 .ss-header .ss-brand-name { font-weight: 800; font-size: 17px; color: var(--text-on-background); }
-.ss-header.yp-header .ss-header-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 64px; }
+.ss-header.yp-header .ss-header-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 64px; padding-inline: 24px; }
 .yp-brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text-on-background); text-decoration: none; font-weight: 800; font-size: 17px; white-space: nowrap; }
 .yp-brand svg, .yp-brand img { width: 28px; height: 28px; display: block; }
 .ss-header-nav { display: flex; align-items: center; gap: 28px; }
@@ -150,10 +155,10 @@ main .ss-section h2 { color: var(--hero-text); }
 .ss-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .yp-table { width: 100%; border-collapse: collapse; font-size: 15.5px; }
 .yp-table caption { caption-side: top; text-align: left; font-weight: 700; padding: 12px 14px 10px; color: var(--text-on-surface); }
-.yp-table thead th { background: var(--tone); text-align: left; font-weight: 700; padding: 10px 14px; border-bottom: 1px solid #d8dfdd; color: var(--text-on-surface); }
+.yp-table thead th { background: var(--tone); text-align: left; font-weight: 700; padding: 10px 14px; border-bottom: 1px solid #d8dfdd; color: var(--text-on-surface); white-space: nowrap; }
 .yp-table th, .yp-table td { padding: 9px 14px; border-bottom: 1px solid var(--tone); text-align: left; color: var(--text-on-surface); }
 .yp-table tbody th { font-weight: 600; }
-.yp-checked { margin: 10px 2px 0; font-size: 13px; color: var(--muted-on-surface); }
+.yp-checked { margin: 10px 14px 0; font-size: 13px; color: var(--muted-on-surface); }
 .yp-media { margin: 26px 0 0; }
 .yp-media img { display: block; width: 100%; max-width: 720px; height: auto; border-radius: var(--card-radius); }
 .yp-media figcaption { margin-top: 10px; font-size: 14px; color: var(--muted-on-surface); max-width: 62ch; }
@@ -222,7 +227,7 @@ main .ss-section h2 { color: var(--hero-text); }
 .yp-form-status { margin: 0; font-size: 15.5px; font-weight: 600; min-height: 24px; color: var(--text-on-surface); }
 .yp-form-status[data-state="sent"] { color: var(--secondary); }
 .yp-form-status[data-state="error"] { color: var(--error-red); }
-.yp-closing { padding: 8px 0 72px; display: grid; gap: 14px; }
+.yp-closing { padding: 8px 0 72px; }
 .yp-closing p { margin: 0; color: var(--muted); max-width: 60ch; }
 .yp-closing-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
 
@@ -249,6 +254,14 @@ main .ss-section h2 { color: var(--hero-text); }
 @media (max-width: 720px) {
   html { font-size: 16px; }
   .ss-header-nav { display: none; }
+  /* The nav hands over to the kit's drawer from here down: show the menu button whenever the nav is hidden,
+     not only when the header's container query fires, so no width band is left without navigation. */
+  .ss-header-menu { display: block; }
+  /* The kit ellipsis-truncates the brand's name on phones; the full name fits at this size, and if a
+     narrower viewport ever appears it wraps to two lines instead of reading cut. */
+  .yp-header .yp-brand { font-size: 15px; }
+  .yp-header .ss-header-row { gap: 12px; }
+  .ss-header .ss-header-row > a.yp-brand > span:not([class]) { white-space: normal; overflow: visible; text-overflow: clip; }
   .yp-hero .ss-hero-tool { max-width: 100%; }
   .ss-tool { padding: 20px; }
   .ss-paste-row { flex-direction: column; }

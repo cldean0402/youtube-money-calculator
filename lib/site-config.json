@@ -6,432 +6,257 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "YouTube Money Calculator – Free Earnings Estimator",
-    "description": "Paste a video link or enter your views to estimate daily, monthly and yearly YouTube earnings. Free, no sign-up, every rate sourced and dated.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Money Calculator",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "354f081c4dbdedac7582f17ffc2d22b96f4b984da8012b2b00465e5cc389b0f0",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:46da33b09247c98351d16d711285ad9a8b555e50b1f426d63a70df087a2342dd",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-15"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Youtube Money Calculator",
-    "description": "Write to the owner of Youtube Money Calculator about a wrong estimate, a missing feature or a privacy request. Use the message form on this page.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ab0800afe6d8fabb2965d1b29b1f383074e06807436f42a0fc809586f27da7a5",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:5e9e3addd076d3ced1765c951ddddce32f292f9a02383d96eecd71dd9e556ba4",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-15"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy — Youtube Money Calculator",
-    "description": "What Youtube Money Calculator stores: estimates run in your browser, lookups send only a video ID, and contact form messages are kept for the owner to answer.",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "b64456c016bd70eb1fb10506d539cea4bb0c007109545baaa00ce7a1b0af3821",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:7e475bcba7b392eeb483886884a007cc7589d2aaaf132913d6b07b07fb5baa65",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-15"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use — Youtube Money Calculator",
-    "description": "Terms for using Youtube Money Calculator: estimates are illustrative ranges, not payout statements, and the site is independent of YouTube and Google.",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "a147d78e79b249e6f3d727030cc2479c62abb8b343a1bf6a23cb4cb5d6e8acd4",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:3b796d64858541147bfe0bdb9685fd6ca72ec8a28147f3ed4b074ca721f03c96",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-15"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookies — Youtube Money Calculator",
-    "description": "Youtube Money Calculator sets no advertising or tracking cookies. This page lists what your browser keeps for the tool and how to clear it.",
-    "index": true,
-    "canonical": "/cookies/",
-    "navLabel": "Cookies — Youtube Money Calculator",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "d5468508dbe523345eee85df2cb9c5708864a50d8534ddcbdf737349143985f8",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:467e1ad8721654e63f87cd8962d13f27e8ec157a88a2efe9441c7a58b6b12288",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-15"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "YouTube Money Calculator – Free Earnings Estimator",
+      "description": "Paste a video link or enter your views to estimate daily, monthly and yearly YouTube earnings. Free, no sign-up, every rate sourced and dated.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Money Calculator",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "354f081c4dbdedac7582f17ffc2d22b96f4b984da8012b2b00465e5cc389b0f0",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:46da33b09247c98351d16d711285ad9a8b555e50b1f426d63a70df087a2342dd",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-15"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Youtube Money Calculator",
+      "description": "Write to the owner of Youtube Money Calculator about a wrong estimate, a missing feature or a privacy request. Use the message form on this page.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ab0800afe6d8fabb2965d1b29b1f383074e06807436f42a0fc809586f27da7a5",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:5e9e3addd076d3ced1765c951ddddce32f292f9a02383d96eecd71dd9e556ba4",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-15"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy — Youtube Money Calculator",
+      "description": "What Youtube Money Calculator stores: estimates run in your browser, lookups send only a video ID, and contact form messages are kept for the owner to answer.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b64456c016bd70eb1fb10506d539cea4bb0c007109545baaa00ce7a1b0af3821",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:7e475bcba7b392eeb483886884a007cc7589d2aaaf132913d6b07b07fb5baa65",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-15"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use — Youtube Money Calculator",
+      "description": "Terms for using Youtube Money Calculator: estimates are illustrative ranges, not payout statements, and the site is independent of YouTube and Google.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a147d78e79b249e6f3d727030cc2479c62abb8b343a1bf6a23cb4cb5d6e8acd4",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:3b796d64858541147bfe0bdb9685fd6ca72ec8a28147f3ed4b074ca721f03c96",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-15"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookies — Youtube Money Calculator",
+      "description": "Youtube Money Calculator sets no advertising or tracking cookies. This page lists what your browser keeps for the tool and how to clear it.",
+      "index": true,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies — Youtube Money Calculator",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d5468508dbe523345eee85df2cb9c5708864a50d8534ddcbdf737349143985f8",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:467e1ad8721654e63f87cd8962d13f27e8ec157a88a2efe9441c7a58b6b12288",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-15"
+    }
+  ],
   "nav": [
-  {
-    "label": "Money Calculator",
-    "href": "/"
-  }
-],
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    },
+    {
+      "label": "Privacy",
+      "href": "/privacy/"
+    },
+    {
+      "label": "Terms",
+      "href": "/terms/"
+    },
+    {
+      "label": "Cookies",
+      "href": "/cookies/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#0f2e2a",
-  "surface": "#ffffff",
-  "text": "#e9e5da",
-  "accent": "#f0a41c",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "One dark pine field per page holding a single white working",
-  "navigationModel": "",
-  "heroComposition": "One compact H1 centred above the tool card; nothing else abo",
-  "radiusFamily": "Two radii only: 10px on controls, 14px on cards; nested corn",
-  "buttonGeometry": "Flat amber fill, 56px tall on the primary path, no gradient",
-  "surfaceTreatment": "White cards float on the pine field with one soft shadow; te",
-  "backgroundTexture": "None — the ground is one flat committed colour; the range ba",
-  "dataDisplay": "Money figures tabular; rates and comparisons always as low–h",
-  "iconLanguage": "None beyond the brand mark; figures and bands carry the mean",
-  "sectionSequence": [
-    "tool",
-    "how-it-works",
-    "formula",
-    "earnings-factors",
-    "conversion-table",
-    "methodology",
-    "faq",
-    "closing-echo-to-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "",
-    "",
-    ""
-  ],
-  "typeScale": 1.25,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 68,
-  "maxWidth": 1040,
-  "colors": {
     "background": "#0f2e2a",
     "surface": "#ffffff",
     "text": "#e9e5da",
     "accent": "#f0a41c",
-    "secondary": "#163b36",
-    "gradient": {
-      "angle": 165,
-      "from": "#2a3c28",
-      "to": "#535126"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "One dark pine field per page holding a single white working",
+    "navigationModel": "",
+    "heroComposition": "One compact H1 centred above the tool card; nothing else abo",
+    "radiusFamily": "Two radii only: 10px on controls, 14px on cards; nested corn",
+    "buttonGeometry": "Flat amber fill, 56px tall on the primary path, no gradient",
+    "surfaceTreatment": "White cards float on the pine field with one soft shadow; te",
+    "backgroundTexture": "None — the ground is one flat committed colour; the range ba",
+    "dataDisplay": "Money figures tabular; rates and comparisons always as low–h",
+    "iconLanguage": "None beyond the brand mark; figures and bands carry the mean",
+    "sectionSequence": [
+      "tool",
+      "how-it-works",
+      "formula",
+      "earnings-factors",
+      "conversion-table",
+      "methodology",
+      "faq",
+      "closing-echo-to-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.25,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 68,
+    "maxWidth": 1040,
+    "colors": {
+      "background": "#0f2e2a",
+      "surface": "#ffffff",
+      "text": "#e9e5da",
+      "accent": "#f0a41c",
+      "secondary": "#163b36",
+      "gradient": {
+        "angle": 165,
+        "from": "#2a3c28",
+        "to": "#535126"
+      },
+      "font": "'Hanken Grotesk',system-ui,sans-serif",
+      "headingFont": "'Hanken Grotesk',system-ui,sans-serif"
     },
-    "font": "'Hanken Grotesk',system-ui,sans-serif",
-    "headingFont": "'Hanken Grotesk',system-ui,sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "H1 one compact line centred; the tool card is the hero's bod"
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.2,
-      "section": 1.3
+    "variantDefaults": {
+      "hero": "H1 one compact line centred; the tool card is the hero's bod"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 1,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Know what a view is worth.",
-    "lede": "Paste a video link or enter your views and get a sourced daily, monthly and yearly earnings range in your currency."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.2,
+        "section": 1.3
       },
-      {
-        "type": "tool",
-        "emphasis": "lead",
-        "capability": "yt-earnings-estimator"
-      },
-      {
-        "type": "hero",
-        "label": "Money Calculator",
-        "emphasis": "lead"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "numbered reading column, plain counters at text size",
-                "source": "how-it-works"
-              },
-              {
-                "type": "steps",
-                "variant": "the maths sentence shown as one plain line under each step",
-                "source": "formula"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "sticky": true,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "compact factor list, each factor one line with its source li",
-                "source": "earnings-factors"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "dataGrid",
-        "variant": "white surface card, tabular figures, RPM columns read as ran",
-        "source": "conversion-table",
-        "mobilePresentation": "cards"
-      },
-      {
-        "type": "prose",
-        "variant": "single reading column with dated source links",
-        "source": "methodology"
-      },
-      {
-        "type": "faq",
-        "source": "faq"
-      },
-      {
-        "type": "actions",
-        "variant": "one closing echo link back to the tool",
-        "source": "faq",
-        "label": "Estimate another video"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 1,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "label": "Contact",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "what-to-write-about"
-        },
-        {
-          "type": "prose",
-          "variant": "quiet list, same reading column",
-          "source": "what-the-site-cannot-help-with"
-        },
-        {
-          "type": "prose",
-          "source": "what-to-expect"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Know what a view is worth.",
+      "lede": "Paste a video link or enter your views and get a sourced daily, monthly and yearly earnings range in your currency."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "what-the-tool-sends",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "messages-and-storage"
-        },
-        {
-          "type": "prose",
-          "source": "changes"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "estimates-are-not-payouts",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "independence"
-        },
-        {
-          "type": "prose",
-          "source": "acceptable-use"
-        },
-        {
-          "type": "prose",
-          "source": "contact-and-related-policies"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "what-the-site-keeps",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "what-the-site-does-not-use"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -507,263 +332,462 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "label": "Contact",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-to-write-about"
+          },
+          {
+            "type": "prose",
+            "variant": "quiet list, same reading column",
+            "source": "what-the-site-cannot-help-with"
+          },
+          {
+            "type": "prose",
+            "source": "what-to-expect"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "what-the-tool-sends",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "messages-and-storage"
+          },
+          {
+            "type": "prose",
+            "source": "changes"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "estimates-are-not-payouts",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "independence"
+          },
+          {
+            "type": "prose",
+            "source": "acceptable-use"
+          },
+          {
+            "type": "prose",
+            "source": "contact-and-related-policies"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "what-the-site-keeps",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-the-site-does-not-use"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "tool",
+            "emphasis": "lead",
+            "capability": "yt-earnings-estimator"
+          },
+          {
+            "type": "hero",
+            "label": "Money Calculator",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "numbered reading column, plain counters at text size",
+                    "source": "how-it-works"
+                  },
+                  {
+                    "type": "steps",
+                    "variant": "the maths sentence shown as one plain line under each step",
+                    "source": "formula"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "compact factor list, each factor one line with its source li",
+                    "source": "earnings-factors"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "dataGrid",
+            "variant": "white surface card, tabular figures, RPM columns read as ran",
+            "source": "conversion-table",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "prose",
+            "variant": "single reading column with dated source links",
+            "source": "methodology"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "one closing echo link back to the tool",
+            "source": "faq",
+            "label": "Estimate another video"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [
-  {
-    "id": "yt-earnings-estimator",
-    "title": "YouTube earnings estimator",
-    "summary": "Estimates daily, monthly and yearly ad-revenue ranges from a video link (auto lookup) or manual views, by niche and format, in the visitor's currency.",
-    "operation": "formula",
-    "params": {
-      "expression": "monthly_views * rpm * share / 1000",
-      "precision": 2,
-      "unit": "USD"
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Estimates run in the browser; a link lookup sends only the video ID.",
-    "inputs": [
-      {
-        "id": "monthly_views",
-        "kind": "number",
-        "label": "Views per month",
-        "required": true
+    {
+      "id": "yt-earnings-estimator",
+      "title": "YouTube earnings estimator",
+      "summary": "Estimates daily, monthly and yearly ad-revenue ranges from a video link (auto lookup) or manual views, by niche and format, in the visitor's currency.",
+      "operation": "formula",
+      "params": {
+        "expression": "monthly_views * rpm * share / 1000",
+        "precision": 2,
+        "unit": "USD"
       },
-      {
-        "id": "rpm",
-        "kind": "select",
-        "label": "Niche RPM",
-        "options": [
-          {
-            "value": "12",
-            "label": "Finance $12 / 1K"
-          },
-          {
-            "value": "7",
-            "label": "Technology $7 / 1K"
-          },
-          {
-            "value": "6",
-            "label": "Education $6 / 1K"
-          },
-          {
-            "value": "4",
-            "label": "Gaming $4 / 1K"
-          },
-          {
-            "value": "3",
-            "label": "Entertainment $3 / 1K"
-          }
-        ]
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Estimates run in the browser; a link lookup sends only the video ID.",
+      "inputs": [
+        {
+          "id": "monthly_views",
+          "kind": "number",
+          "label": "Views per month",
+          "required": true
+        },
+        {
+          "id": "rpm",
+          "kind": "select",
+          "label": "Niche RPM",
+          "options": [
+            {
+              "value": "12",
+              "label": "Finance $12 / 1K"
+            },
+            {
+              "value": "7",
+              "label": "Technology $7 / 1K"
+            },
+            {
+              "value": "6",
+              "label": "Education $6 / 1K"
+            },
+            {
+              "value": "4",
+              "label": "Gaming $4 / 1K"
+            },
+            {
+              "value": "3",
+              "label": "Entertainment $3 / 1K"
+            }
+          ]
+        },
+        {
+          "id": "share",
+          "kind": "select",
+          "label": "Format",
+          "options": [
+            {
+              "value": "0.55",
+              "label": "Long-form (55% creator share)"
+            },
+            {
+              "value": "0.08",
+              "label": "Shorts (creator pool)"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "value",
+          "label": "Estimated monthly earnings"
+        }
+      ],
+      "states": {
+        "idle": "Paste box empty, primary button quiet with a label naming what it waits for",
+        "working": "One progress line naming the stage (Reading the video…)",
+        "success": "Range band with daily, monthly, yearly and per-1K figures in place",
+        "error": "Plain-language failure with a one-tap switch to manual entry",
+        "empty": "No result box drawn before the first estimate"
       },
-      {
-        "id": "share",
-        "kind": "select",
-        "label": "Format",
-        "options": [
-          {
-            "value": "0.55",
-            "label": "Long-form (55% creator share)"
-          },
-          {
-            "value": "0.08",
-            "label": "Shorts (creator pool)"
-          }
-        ]
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "value",
-        "label": "Estimated monthly earnings"
-      }
-    ],
-    "states": {
-      "idle": "Paste box empty, primary button quiet with a label naming what it waits for",
-      "working": "One progress line naming the stage (Reading the video…)",
-      "success": "Range band with daily, monthly, yearly and per-1K figures in place",
-      "error": "Plain-language failure with a one-tap switch to manual entry",
-      "empty": "No result box drawn before the first estimate"
-    },
-    "validation": [
-      {
-        "id": "views-min",
-        "rule": "views = 0",
-        "message": "Enter a view count of zero or more."
-      }
-    ],
-    "limits": {
-      "maxInputBytes": 1024,
-      "notes": "Lookup reads only the video's public stats; when the API is not connected the tool degrades to manual entry with the same maths."
-    },
-    "telemetry": [
-      "yt-earnings-estimator-run"
-    ]
-  }
-],
+      "validation": [
+        {
+          "id": "views-min",
+          "rule": "views = 0",
+          "message": "Enter a view count of zero or more."
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 1024,
+        "notes": "Lookup reads only the video's public stats; when the API is not connected the tool degrades to manual entry with the same maths."
+      },
+      "telemetry": [
+        "yt-earnings-estimator-run"
+      ]
+    }
+  ],
   "toolSpecs": [],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["formula"],"requiresAuth":false,"requiresBilling":false},
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "formula"
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
   "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "72bc4a27f2fd4c4771b0c5765d023dfef787da98a2558878134111cad500fd04",
   "assetPlan": [
-  {
-    "path": "/images/shorts-creator-filming.png",
-    "subject": "A creator filming a vertical video on a phone mounted on a gimbal stabilizer, against open sky",
-    "purpose": "",
-    "alt": "A hand holding a smartphone on a motorized gimbal, filming outdoors",
-    "source": "https://images.pexels.com/photos/6545581/pexels-photo-6545581.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-person-holding-an-osmo-mobile-with-cellphone-6545581/",
-    "license": "pexels-license",
-    "attribution": "Ilyas Chabli via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "how-it-works",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Set at the reading column's width inside the how-it-works section, corners at the card radius, with the muted grey-green cast kept so it sits inside the pine pa",
-    "caption": "Shorts and long-form videos are filmed the same way — but paid at very different rates."
-  },
-  {
-    "path": "/images/entities/conv-10k.svg",
-    "subject": "10,000",
-    "purpose": "",
-    "alt": "10,000",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "conv-10k",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/conv-50k.svg",
-    "subject": "50,000",
-    "purpose": "",
-    "alt": "50,000",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "conv-50k",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/conv-100k.svg",
-    "subject": "100,000",
-    "purpose": "",
-    "alt": "100,000",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "conv-100k",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/conv-500k.svg",
-    "subject": "500,000",
-    "purpose": "",
-    "alt": "500,000",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "conv-500k",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/conv-1m.svg",
-    "subject": "1,000,000",
-    "purpose": "",
-    "alt": "1,000,000",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "conv-1m",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/shorts-creator-filming.png",
+      "subject": "A creator filming a vertical video on a phone mounted on a gimbal stabilizer, against open sky",
+      "purpose": "",
+      "alt": "A hand holding a smartphone on a motorized gimbal, filming outdoors",
+      "source": "https://images.pexels.com/photos/6545581/pexels-photo-6545581.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-person-holding-an-osmo-mobile-with-cellphone-6545581/",
+      "license": "pexels-license",
+      "attribution": "Ilyas Chabli via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "how-it-works",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set at the reading column's width inside the how-it-works section, corners at the card radius, with the muted grey-green cast kept so it sits inside the pine pa",
+      "caption": "Shorts and long-form videos are filmed the same way — but paid at very different rates."
+    },
+    {
+      "path": "/images/entities/conv-10k.svg",
+      "subject": "10,000",
+      "purpose": "",
+      "alt": "10,000",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "conv-10k",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/conv-50k.svg",
+      "subject": "50,000",
+      "purpose": "",
+      "alt": "50,000",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "conv-50k",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/conv-100k.svg",
+      "subject": "100,000",
+      "purpose": "",
+      "alt": "100,000",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "conv-100k",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/conv-500k.svg",
+      "subject": "500,000",
+      "purpose": "",
+      "alt": "500,000",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "conv-500k",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/conv-1m.svg",
+      "subject": "1,000,000",
+      "purpose": "",
+      "alt": "1,000,000",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "conv-1m",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{\n  --background:#0F2E2A; --surface:#FFFFFF; --surface-alt:#163B36;\n  --text:#E9E5DA; --text-on-surface:#142826; --muted:#A9BDB6;\n  --muted-on-surface:#5B6B67; --accent:#F0A41C; --on-accent:#201A05;\n  --line:#2A453F; --radius:10px; --card-radius:14px;\n}\nhtml{background:var(--background);color:var(--text);font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:17px;line-height:1.6;}\nh1,h2,h3{font-weight:800;line-height:1.12;letter-spacing:-0.01em;text-wrap:balance;}\nbutton,input,select{font-family:inherit;}\n:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}\n\n \n.ss-nav a{color:var(--text);text-decoration:none;font-weight:600;font-size:15px;}\n.ss-nav a:hover,.ss-nav a[aria-current]{color:var(--accent);}\n\n \n.ss-tool{background:var(--surface);color:var(--text-on-surface);border-radius:var(--card-radius);\n  width:100%;max-width:760px;margin-inline:auto;padding:32px;box-sizing:border-box;}\n.ss-tool,.ss-tool *{min-width:0;}\n.paste-row{display:flex;gap:12px;align-items:stretch;}\n.paste-row input{flex:1;width:100%;}\n.paste-row .ss-primary{flex-shrink:0;}\n@media (max-width:640px){.paste-row{flex-direction:column;}.paste-row .ss-primary{width:100%;}}\n\n \nbutton.ss-primary{background:var(--accent);color:var(--on-accent);border:none;border-radius:var(--radius);\n  font-weight:800;font-size:17px;min-height:52px;padding:0 28px;}\nbutton.ss-primary:hover{background:#E09610;}\nbutton.ss-primary:active{background:#C98507;}\nbutton.ss-primary[aria-disabled=\"true\"]{opacity:.45;cursor:not-allowed;background:var(--accent);}\nbutton.ss-secondary{background:transparent;color:var(--text-on-surface);border:1.5px solid var(--text-on-surface);\n  border-radius:var(--radius);font-weight:600;min-height:52px;padding:0 22px;}\nbutton.ss-secondary:hover{background:#E4E1D7;}\n\n \ninput,select{border:1.5px solid var(--text-on-surface);border-radius:var(--radius);background:var(--surface);\n  color:var(--text-on-surface);font-size:16px;min-height:52px;padding:0 16px;width:100%;box-sizing:border-box;}\ninput:hover,select:hover{border-width:2px;padding:0 15px;}\nselect:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:1px;}\nselect:disabled{opacity:.5;cursor:not-allowed;}\nselect{appearance:none;}\n\n \n\n \nhtml[data-state=\"result\"] .ss-result-big{animation:rise .24s ease-out both;}\nhtml[data-state=\"result\"] .ss-range-bar>span{transform-origin:left;animation:grow .24s ease-out both;}\n@keyframes rise{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}\n@keyframes grow{from{transform:scaleX(0);}to{transform:scaleX(1);}}\n@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}\n\n \n.ss-band{background:var(--surface-alt);}\n\n \n.ss-result-rows b{font-variant-numeric:tabular-nums;}\n.ss-alert{border-left:4px solid var(--accent);background:#FBF3E0;color:#4A3608;border-radius:0 var(--radius) var(--radius) 0;padding:14px 16px;}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "yt-earnings-estimator"
+    "executableCapabilityIds": [
+      "yt-earnings-estimator"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap"],
   "ogImage": "/images/shorts-creator-filming.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Site",
-    "links": [
-      {
-        "label": "Money Calculator",
-        "href": "/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "Money Calculator",
+          "href": "/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
   "footerNote": "Youtube Money Calculator is an independent site run by its owner, not affiliated with YouTube or Google. Estimates are illustrative ranges, not payout statements."
 }

@@ -22,9 +22,22 @@ export function Rich({ text }: { text: string }) {
 
 export function Paragraphs({ body }: { body: string | string[] | undefined }) {
   const list = body === undefined ? [] : Array.isArray(body) ? body : [body];
+  // The approved copy sometimes stores one sentence's inline link as its own array item
+  // ("…described on the", "[cookie page](/cookies/)", ". Data is not sold…"). An item that
+  // does not end a sentence continues the previous paragraph, so the sentence flows instead
+  // of breaking around the link with its punctuation stranded on its own line.
+  const merged: string[] = [];
+  for (const part of list) {
+    const previous = merged[merged.length - 1];
+    if (previous !== undefined && !/[.!?:]["')\]]?$/.test(previous.trimEnd())) {
+      merged[merged.length - 1] = previous.trimEnd() + part;
+    } else {
+      merged.push(part);
+    }
+  }
   return (
     <>
-      {list.map((p, i) => (
+      {merged.map((p, i) => (
         <p key={i}><Rich text={p} /></p>
       ))}
     </>

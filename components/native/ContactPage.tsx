@@ -7,27 +7,6 @@ import { ItemList, Rich } from "../site/parts";
 import ContactForm from "../site/ContactForm";
 
 type SectionData = PageContent["sections"][number];
-type Media = { src: string; alt: string; credit?: string; sourceUrl?: string };
-
-const mediaOf = (s: SectionData | undefined): Media | undefined =>
-  (s as { image?: Media } | undefined)?.image;
-
-function MediaFigure({ image }: { image: Media }) {
-  return (
-    <figure className="yp-media">
-      <img src={image.src} alt={image.alt} loading="lazy" />
-      <figcaption>
-        {image.sourceUrl ? (
-          <a href={image.sourceUrl} target="_blank" rel="noopener noreferrer">
-            {image.credit}
-          </a>
-        ) : (
-          image.credit
-        )}
-      </figcaption>
-    </figure>
-  );
-}
 
 /**
  * Contact: the working form is the page's primary surface and lands where the
@@ -74,15 +53,11 @@ export default function ContactPage({ content, config }: { content: PageContent;
             ) : null}
           </div>
         </div>
-        {rest.map((s) => {
-          const image = mediaOf(s);
-          return (
-            <Section key={s.id} id={s.id} title={s.title} lead={s.body ? <Rich text={s.body} /> : undefined}>
-              {image ? <MediaFigure image={image} /> : null}
-              {s.items ? <ItemList items={s.items} /> : null}
-            </Section>
-          );
-        })}
+        {rest.map((s) => (
+          <Section key={s.id} id={s.id} title={s.title} lead={s.body ? <Rich text={s.body} /> : undefined}>
+            {s.items ? <ItemList items={s.items} /> : null}
+          </Section>
+        ))}
         {content.faq?.length ? (
           <Section id="faq" title={strings.faqTitle}>
             <Faq items={content.faq} />
