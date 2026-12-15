@@ -28,8 +28,11 @@ export async function handleContact(request, env) {
   if (!name || !email.includes("@") || !message) return json({ error: "invalid_message" }, 400);
   if (!env.DB) return json({ error: "store_unavailable" }, 503);
   try {
-    await env.DB.prepare("INSERT INTO shipsite_contact_messages (name, email, message, created_at) VALUES (?, ?, ?, ?)")
-      .bind(name, email, message, new Date().toISOString()).run();
+    const id = "msg_" + Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
+    const path = new URL(request.url).pathname;
+    const payload = JSON.stringify({ name, email, message });
+    await env.DB.prepare("INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)")
+      .bind(id, path, payload, new Date().toISOString()).run();
   } catch (error) {
     console.error("contact-store-failed", error?.message);
     return json({ error: "store_failed" }, 500);

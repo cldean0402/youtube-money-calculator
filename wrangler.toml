@@ -51,8 +51,10 @@ NEXT_PUBLIC_SITE_URL = "https://prj-d4594ab7-6bd-youtube-money-c.shipsite-previe
 SHIPSITE_ENVIRONMENT = "preview"
 
 [env.production]
+# Production writes to its own D1 database so QA's preview test data never
+# mixes with visitor messages (the live Worker already inserts here).
 d1_databases = [
-  { binding = "DB", database_name = "youtube-money-calculator-db", database_id = "b2e31893-dcf9-4d2f-8cef-c6ce2bbbaaf6" }
+  { binding = "DB", database_name = "youtube-money-calculator-db-prod", database_id = "9f7a8f59-5d3b-4c65-9134-3feaab92ab67" }
 ]
 
 name = "youtube-money-calculator"
