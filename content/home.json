@@ -1,0 +1,350 @@
+{
+  "title": "YouTube Money Calculator – Estimate Video Earnings",
+  "description": "Paste a YouTube video link to estimate its ad earnings. Free and no sign-up: the calculator reads the video's public stats and returns an RPM-based revenue range.",
+  "h1": "YouTube Money Calculator",
+  "heroText": "Paste a YouTube video link and see what its views are worth. The calculator reads the video's public view count, likes and length, tells long-form from Shorts, and returns an ad-revenue range for the video's niche. If a video is private, deleted or out of reach, enter your views by hand and the same estimate runs. Free, no sign-up, nothing is stored.",
+  "ctas": [
+    {
+      "label": "Estimate my video",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Report a wrong estimate",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the estimate works",
+      "body": "The math behind every range is short enough to state in full, so you can check it against your own numbers from YouTube Studio.",
+      "steps": [
+        {
+          "title": "Paste the video link",
+          "body": "The calculator fetches the video's public view count, likes and length, and reads whether it is a long-form upload or a Short. This saves you hunting for numbers, and it works the same for any public video. If the video cannot be read, the same estimate runs on views you enter yourself."
+        },
+        {
+          "title": "Split long-form from Shorts",
+          "body": "Videos of one minute or less count as YouTube Shorts and use Shorts rates; everything longer uses long-form rates. The two pay in completely different ways, and tools that mix them produce a number that is off by a factor of ten or more."
+        },
+        {
+          "title": "Apply a long-form RPM range",
+          "body": "Long-form earnings are views ÷ 1,000 × RPM, where RPM is what a creator keeps per 1,000 views after YouTube's 45% revenue share. The tool uses a range, not a single figure, because your audience's countries and your niche move the rate."
+        },
+        {
+          "title": "Return the range, not a point",
+          "body": "You get a low and a high figure. Any calculator that returns one exact number is pretending to know your RPM, which only YouTube Analytics can tell you."
+        }
+      ]
+    },
+    {
+      "id": "rpm-by-niche",
+      "title": "RPM ranges by niche",
+      "body": "Averages hide the spread, so the table below is the spread. The middle column is the per-1,000-views rate after revenue share for long-form video; the right column is what sponsors typically pay per 1,000 views in that niche, which ad revenue never captures.",
+      "items": [
+        {
+          "title": "Niche beats view count",
+          "body": "A finance channel with 10,000 views per video can out-earn a gaming channel with 100,000. Pick your niche honestly; it moves the estimate more than anything else you enter."
+        },
+        {
+          "title": "Your Studio RPM wins",
+          "body": "Once a channel is in the YouTube Partner Program, its real RPM sits in YouTube Analytics. Use this calculator for a range and for goals; use your Studio figure for planning."
+        }
+      ],
+      "table": {
+        "caption": "Long-form RPM and sponsorship CPM by niche, as of 2026-12-14",
+        "columns": [
+          "Niche",
+          "Long-form RPM",
+          "Sponsor CPM per 1,000 views"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Finance",
+              "$12–$35",
+              "$40–$80"
+            ],
+            "status": "working",
+            "recordKey": "rpm-finance",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator?c=mrbeast"
+          },
+          {
+            "cells": [
+              "Technology",
+              "$6–$18",
+              "$30–$60"
+            ],
+            "status": "working",
+            "recordKey": "rpm-technology",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator?c=mrbeast"
+          },
+          {
+            "cells": [
+              "Automotive",
+              "$4–$10",
+              "$25–$50"
+            ],
+            "status": "working",
+            "recordKey": "rpm-automotive",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator?c=mrbeast"
+          },
+          {
+            "cells": [
+              "Travel",
+              "$4–$10",
+              "$20–$40"
+            ],
+            "status": "working",
+            "recordKey": "rpm-travel",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator?c=mrbeast"
+          },
+          {
+            "cells": [
+              "Health & fitness",
+              "$5–$12",
+              "$25–$45"
+            ],
+            "status": "working",
+            "recordKey": "rpm-health",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator?c=mrbeast"
+          },
+          {
+            "cells": [
+              "Beauty & fashion",
+              "$3–$9",
+              "$20–$40"
+            ],
+            "status": "working",
+            "recordKey": "rpm-beauty",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://sponsorradar.com/youtube-money-calculator?c=mrbeast"
+          }
+        ],
+        "lastCheckedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "shorts",
+      "title": "YouTube Shorts pay differently",
+      "body": "Shorts do not earn the table's rates. Ad money for Shorts goes into a shared creator pool, which YouTube splits among creators by their share of eligible views, so a Short earns a fraction of a long-form video with the same view count.",
+      "items": [
+        {
+          "title": "Per 1,000 views: $0.04–$0.15",
+          "body": "Most estimates put Shorts at roughly $0.04 to $0.15 per 1,000 views, versus dollars for long-form."
+        },
+        {
+          "title": "Only engaged views count",
+          "body": "YouTube pays on engaged views and excludes views of content outside its advertiser-friendly guidelines, such as reuploaded clips."
+        },
+        {
+          "title": "The pool rules change in 2027",
+          "body": "From February 1, 2027, sharing in Shorts ad revenue requires 10 million qualified Shorts views in the last 90 days."
+        }
+      ],
+      "image": {
+        "src": "/images/shorts-creator-filming.png",
+        "alt": "A creator filming a vertical video with a smartphone on a gimbal",
+        "credit": "Ilyas Chabli via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/a-person-holding-an-osmo-mobile-with-cellphone-6545581/"
+      }
+    },
+    {
+      "id": "partner-program",
+      "title": "You need the YouTube Partner Program first",
+      "body": "Every figure on this page assumes the video is monetized. Views on a channel outside the YouTube Partner Program earn $0, which is why the eligibility gate matters before any estimate.",
+      "items": [
+        {
+          "title": "Two ways in",
+          "body": "Join with 1,000 subscribers plus 4,000 qualified watch hours in 12 months, or 1,000 subscribers plus 10 million qualified Shorts views in 90 days ([YouTube's eligibility page](https://support.google.com/youtube/answer/72851?hl=en))."
+        },
+        {
+          "title": "It must stay in good standing",
+          "body": "Active Community Guidelines strikes, a missing AdSense account or a country where the program is unavailable all keep a channel out of monetization."
+        },
+        {
+          "title": "Accept the new terms",
+          "body": "YouTube asks creators to review and accept updated Partner Program terms in Studio by January 31, 2027, to keep full monetization."
+        }
+      ]
+    },
+    {
+      "id": "per-video",
+      "title": "What one video earns",
+      "body": "Per-video math is the same formula on one upload's views. A technology channel's video with 50,000 long-form views, at the niche's $6–$18 RPM, returns roughly $300–$900 per video from ad revenue alone.",
+      "items": [
+        {
+          "title": "Multiply by your upload rate",
+          "body": "Two videos a week at that range is $2,400–$7,200 a month. The calculator's reverse mode answers the other direction: views needed to hit a target."
+        },
+        {
+          "title": "Sponsors change the picture",
+          "body": "In technology and finance, a single brand deal often pays more than the video's ad revenue. The sponsorship column in the table above is the better planning number for many channels."
+        }
+      ]
+    },
+    {
+      "id": "what-moves-the-rate",
+      "title": "What moves your rate",
+      "body": "Same niche, same views, very different money. These are the levers between the low and the high end of a range.",
+      "items": [
+        {
+          "title": "Where your viewers are",
+          "body": "Views from the US, UK, Canada and Australia earn the top of a niche range; most other markets sit far lower."
+        },
+        {
+          "title": "Monetized views share",
+          "body": "Not every view shows an ad: ad blockers, embedding and viewing contexts cut the share YouTube can monetize, which is why RPM counts all views but pays on fewer."
+        },
+        {
+          "title": "Ad load and formats",
+          "body": "Mid-roll ads and memberships lift RPM. YouTube's own guidance lists turning on all monetization features as the main way to raise it."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What this estimate is not",
+      "body": "Honest limits, stated before you rely on the number.",
+      "items": [
+        {
+          "title": "Ad revenue only",
+          "body": "The range covers YouTube ad and Premium revenue. Brand deals, merch, memberships and affiliate income sit on top and are your own to add."
+        },
+        {
+          "title": "A range, never a promise",
+          "body": "Your actual RPM depends on your audience and your niche, and only YouTube Analytics reports it exactly."
+        },
+        {
+          "title": "Needs a readable video",
+          "body": "The link lookup works on public videos. Private, deleted or region-locked videos fall back to manual entry of your view count."
+        },
+        {
+          "title": "Not affiliation",
+          "body": "This is an independent site run by its owner. It is not affiliated with, endorsed by, or connected to YouTube or Google, and it never sees your account: the link lookup reads public data only."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does the calculator ask for a video link instead of view numbers?",
+      "answer": "So you do not have to look anything up. Paste the link, and the calculator reads the video's public view count, likes and length, then runs the estimate on real numbers. The link is used only to fetch that public data during your visit and is not stored."
+    },
+    {
+      "question": "What is the difference between RPM and CPM?",
+      "answer": "CPM is what advertisers pay per 1,000 ad impressions, before YouTube's cut. RPM is what the creator earns per 1,000 views, after YouTube's 45% revenue share and counting every view, not just monetized ones. That is why RPM is always the smaller figure. See [YouTube's own explanation of RPM](https://support.google.com/youtube/answer/9314357?hl=en)."
+    },
+    {
+      "question": "How accurate is the estimate?",
+      "answer": "It is a range based on published RPM figures for your niche and format, so it shows what a video like yours typically earns. A channel still outside the YouTube Partner Program earns nothing from views, and geography within a niche can move the true number above or below the range."
+    },
+    {
+      "question": "Does the estimate include sponsorships?",
+      "answer": "No. The calculator estimates YouTube ad revenue only. The niche table shows typical sponsorship CPM beside ad RPM, because for many niches a brand deal per video pays more than ads."
+    },
+    {
+      "question": "Do you store my video link or results?",
+      "answer": "No. The link you paste is fetched during your visit to read public video data, and nothing is kept afterwards. There is no account, and the site runs no advertising or tracking cookies. Details are in our [privacy policy](/privacy/), and the terms of use are in [our terms](/terms/)."
+    },
+    {
+      "question": "What if a video is private or deleted?",
+      "answer": "The link lookup fails on videos it cannot read. Enter your view count manually and choose your niche and format; the same RPM-based estimate runs. This also works before you publish, to price a target before filming."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Youtube Money Calculator",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Paste a YouTube video link to estimate its ad revenue from public view data, with long-form and Shorts RPM ranges by niche."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does the calculator ask for a video link instead of view numbers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "So you do not have to look anything up. Paste the link, and the calculator reads the video's public view count, likes and length, then runs the estimate on real numbers. The link is used only to fetch that public data during your visit and is not stored."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between RPM and CPM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CPM is what advertisers pay per 1,000 ad impressions, before YouTube's cut. RPM is what the creator earns per 1,000 views, after YouTube's 45% revenue share and counting every view, not just monetized ones. That is why RPM is always the smaller figure."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate is the estimate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is a range based on published RPM figures for your niche and format, so it shows what a video like yours typically earns. A channel still outside the YouTube Partner Program earns nothing from views, and geography within a niche can move the true number above or below the range."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the estimate include sponsorships?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The calculator estimates YouTube ad revenue only. The niche table shows typical sponsorship CPM beside ad RPM, because for many niches a brand deal per video pays more than ads."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you store my video link or results?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The link you paste is fetched during your visit to read public video data, and nothing is kept afterwards. There is no account, and the site runs no advertising or tracking cookies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if a video is private or deleted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The link lookup fails on videos it cannot read. Enter your view count manually and choose your niche and format; the same RPM-based estimate runs. This also works before you publish, to price a target before filming."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

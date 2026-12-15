@@ -1,0 +1,46 @@
+{
+  "title": "Contact Youtube Money Calculator",
+  "description": "Write to the people behind Youtube Money Calculator: report a wrong estimated earnings result, suggest a feature, or ask a privacy question.",
+  "h1": "Contact Youtube Money Calculator",
+  "heroText": "This is an independent site run by its owner. The message form below goes straight to that owner, and every message is read.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages fall into one of these groups.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "If an [estimated earnings](/) figure for a video looks off, paste the YouTube video link you used, the number the tool gave you, and the number you expected. Without the link the estimate cannot be checked again."
+        },
+        {
+          "title": "A missing feature or a mistake on the page",
+          "body": "Tell us what you tried to do and where the page got in the way. Short videos and [long-form videos](/) are rated with different figures, so it helps to know which kind of video you were working with."
+        },
+        {
+          "title": "A question about how the estimate is built",
+          "body": "Ask it on the [homepage](/) first: the sections there explain the rate ranges behind the estimate. If the answer is not there, send the question here."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Ask us to delete anything you sent through this form in the same form, and say which message it was."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What this site cannot help with",
+      "body": "The site estimates earnings from public video data. It cannot see private analytics, it is not part of YouTube, and it cannot fix a monetization decision, a demonetized video, or a payment problem on your channel. For those, contact YouTube directly."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Youtube Money Calculator",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Money Calculator"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Terms of Use – Youtube Money Calculator",
+  "description": "Terms for using Youtube Money Calculator: the estimate is an indication, not a promise of income, and the site is not affiliated with YouTube or Google.",
+  "h1": "Terms of Use",
+  "heroText": "By using this site you accept the terms below. They say what the calculator's numbers mean and what the site is and is not.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "estimates-not-promises",
+      "title": "The estimate is an indication",
+      "body": "The calculator combines a video's public data with typical [CPM](/) and revenue share ranges used across the [creator pool](/) to produce [engaged views](/)-based [estimated earnings](/). Real payouts depend on advertiser demand, the mix of ads shown, and agreements the video's channel has that no outside site can see. The result is an estimate, not a quote, and not a promise of income."
+    },
+    {
+      "id": "not-affiliated",
+      "title": "Not affiliated with YouTube",
+      "body": "This is an independent site run by its owner. It is not affiliated with, endorsed by, or connected to YouTube or Google. YouTube and the YouTube logo are trademarks of Google LLC, and this site's name describes what the tool does."
+    },
+    {
+      "id": "fair-use",
+      "title": "Using the site",
+      "body": "You may use the calculator for any lawful purpose, including judging a channel before a sponsorship. Do not submit links automatically at scale or in a way that burdens the site. The copy on this site belongs to its owner; quoting short parts with a link is fine."
+    },
+    {
+      "id": "no-warranty",
+      "title": "No warranty",
+      "body": "The site is offered as is. Public video data can change or disappear, and an estimate can be wrong. The owner is not liable for decisions made on the basis of a result, including sponsorship rates or [music licensing](/) budgets planned around one."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use – Youtube Money Calculator",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Money Calculator"
+    }
+  }
+}
