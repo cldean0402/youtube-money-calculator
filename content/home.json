@@ -2,7 +2,7 @@
   "title": "YouTube Money Calculator – Free Earnings Estimator",
   "description": "Paste a video link or enter your views to estimate daily, monthly and yearly YouTube earnings. Free, no sign-up, every rate sourced and dated.",
   "h1": "YouTube Money Calculator",
-  "heroText": "This YouTube money calculator turns views into an earnings estimate in one screen: enter your daily views and content niche, and it returns estimated daily earnings plus monthly and yearly ranges, with every rate sourced and dated. It is free, needs no account, and runs in your browser — nothing you enter is uploaded. When automatic lookups aren't connected right now, enter your views below and the estimate runs the same.",
+  "heroText": "This YouTube money calculator turns views into an earnings estimate in one screen: paste a video link and it reads the video's public view count for you, then returns estimated daily earnings plus monthly and yearly ranges, with every rate sourced and dated. It is free, needs no account, and entries you type yourself are computed in your browser. When automatic lookups aren't connected right now, enter your views below and the estimate runs the same.",
   "ctas": [
     {
       "label": "Estimate my earnings",
@@ -198,7 +198,7 @@
         },
         {
           "title": "Back to the tool",
-          "body": "Scroll back up, enter your views, and see your estimated daily earnings now."
+          "body": "Scroll back up, paste a video link or enter your views, and see your estimated daily earnings now."
         }
       ]
     },
@@ -227,7 +227,7 @@
     },
     {
       "question": "What happens to the views or link I enter?",
-      "answer": "The estimate runs in your browser and nothing you enter is uploaded or stored. The site also runs no advertising or tracking cookies — the [privacy policy](/privacy/) and [cookie notice](/cookies/) list everything it handles."
+      "answer": "Views, niche and rate figures you type are computed in your browser and never sent to the site. A pasted link sends only the video ID to the site's server, which asks YouTube's public data API for the video's public figures. The site runs no advertising or tracking cookies — the [privacy policy](/privacy/) and [cookie notice](/cookies/) list everything it handles."
     },
     {
       "question": "Is this YouTube's official calculator?",
@@ -303,7 +303,7 @@
             "name": "What happens to the views or link I enter?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The estimate runs in your browser and nothing you enter is uploaded or stored. The site runs no advertising or tracking cookies."
+              "text": "Typed inputs are computed in your browser; a pasted link sends only the video ID for a public-data lookup. The site runs no advertising or tracking cookies."
             }
           },
           {

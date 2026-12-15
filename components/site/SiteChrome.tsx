@@ -19,12 +19,11 @@ const isCurrent = (href: string, pathname?: string) => {
 };
 
 export function BrandMark({ src }: { src?: string }) {
-  if (src) return <img src={src} alt="" width="30" height="30" />;
+  if (src) return <img src={src} alt="" width="28" height="28" />;
   return (
-    <svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30" fill="none">
-      <circle cx="14" cy="15" r="10.5" stroke="#F0A41C" strokeWidth="3.5" />
-      <rect x="15.4" y="13.5" width="8.2" height="3" rx="1.5" fill="#F0A41C" />
-      <path d="M7 15h4.4" stroke="#F0A41C" strokeWidth="2" strokeLinecap="round" />
+    <svg aria-hidden="true" width="28" height="28" viewBox="0 0 64 64" fill="none">
+      <rect width="64" height="64" rx="14" fill="#F0A41C" />
+      <path d="M24 18v28l22-14z" fill="#201A05" />
     </svg>
   );
 }
