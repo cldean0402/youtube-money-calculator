@@ -1,0 +1,112 @@
+{
+  "title": "How Much Does YouTube Pay Per View? RPM Explained",
+  "description": "YouTube typically pays $0.25–$4 per 1,000 views depending on niche, audience country and ad formats. See worked per-view examples and estimate your own earnings.",
+  "h1": "How Much Does YouTube Pay Per View?",
+  "heroText": "YouTube does not pay a fixed rate per view. Your pay arrives through RPM — revenue per mille — which typically lands between $0.25 and $4 per 1,000 views. At $2 RPM, a video with 100,000 views earns about $200; at the bottom of the range, the same views earn $25. Every figure on this page was checked against its source on 15 December 2026. Last updated: 15 December 2026.",
+  "ctas": [
+    {
+      "label": "Estimate your earnings",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "rpm-vs-cpm",
+      "title": "RPM vs CPM: why a per-view figure misleads",
+      "body": "The quickest way to understand per-view pay is to stop thinking in single views. YouTube reports your earnings through two related numbers, and they measure different things. RPM is what you actually earn per 1,000 views after YouTube's revenue share — it is the number on your earnings dashboard and the number that converts views into money. CPM is what advertisers pay per 1,000 ad impressions before any share is taken. The gap between the two is why quoting a single-view rate is almost always wrong: a view only earns money when an ad is actually shown, and most views are not monetized views. Some viewers skip ads, some use ad blockers, some videos attract no advertiser bidding at all, and not every view triggers an ad. RPM already folds all of that loss in, which is why this site estimates earnings from RPM rather than from any per-impression figure. The calculator on the homepage does the same derivation you will see below: it takes an RPM range, applies it to your view count, and returns estimated daily and monthly earnings with the source and observation date shown beside each number.",
+      "items": [
+        {
+          "title": "RPM — what lands in your account",
+          "body": "Revenue per 1,000 views, after YouTube takes its share. It varies by video, channel and month, and it is the honest basis for any earnings estimate."
+        },
+        {
+          "title": "CPM — what advertisers bid",
+          "body": "Cost per 1,000 ad impressions, before YouTube's share and before unsold or skipped ads are discounted. Useful for advertisers, misleading for creators."
+        },
+        {
+          "title": "Monetized views — the hidden discount",
+          "body": "Only views where an ad is actually served earn anything. Because monetized views are a fraction of total views, a per-view rate derived from CPM overstates real earnings; a rate derived from RPM does not."
+        }
+      ]
+    },
+    {
+      "id": "what-moves-pay",
+      "title": "What actually moves your per-view pay",
+      "body": "Two channels with identical view counts can earn very different amounts, because RPM is set by the market around your video rather than by the video itself. Five factors do most of the work, and the first — eligibility — is the gate for all the others: your channel must meet YouTube Partner Program eligibility before any of these rates apply to you at all.",
+      "items": [
+        {
+          "title": "Content niche",
+          "body": "Advertisers pay more to reach viewers of topics tied to spending decisions. Finance and technology videos typically sit at the top of the RPM range; entertainment and vlog-style content typically sits near the bottom."
+        },
+        {
+          "title": "Audience location",
+          "body": "Ad rates differ sharply by country. A view from an advertiser-dense market earns several times what the same view earns where advertisers bid less, so the same video can have a different effective RPM in every region its audience lives in."
+        },
+        {
+          "title": "Ad formats",
+          "body": "Longer skippable and non-skippable formats, plus mid-roll ads on longer videos, raise revenue per view. Videos short enough to carry no mid-rolls earn less per thousand views than the same topic at double the length."
+        },
+        {
+          "title": "Seasonality",
+          "body": "Advertising demand rises and falls through the year, and RPM follows it. The same channel can earn meaningfully more per thousand views in high-demand advertising seasons than in quiet ones."
+        },
+        {
+          "title": "Monetization eligibility",
+          "body": "The baseline requirement. Until your channel is accepted into the YouTube Partner Program, no RPM applies and the views earn nothing regardless of niche or location."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples: views × RPM",
+      "body": "The arithmetic behind every estimate is one line: views ÷ 1,000 × RPM = earnings. Divide your views by 1,000 to get how many thousands you have, then multiply by your RPM. In per-view terms, the range at the top of this page works out to between $0.00025 and $0.004 for a single view — numbers too small to reason with, which is exactly why RPM is the better unit. Check any row of the table below with the same formula.",
+      "items": [
+        {
+          "title": "10,000 views at $1 RPM",
+          "body": "10 × $1 = $10. A modest long-form video earning a mid-range-ish RPM on a small audience."
+        },
+        {
+          "title": "100,000 views at $2 RPM",
+          "body": "100 × $2 = $200. The same formula at the example from the top of this page: double the RPM, double the result."
+        },
+        {
+          "title": "100,000 views at $0.25 RPM",
+          "body": "100 × $0.25 = $25. The bottom of the range — typical for entertainment content with a low-value ad market — earns eight times less than the $2 case on identical views."
+        },
+        {
+          "title": "500,000 views at $4 RPM",
+          "body": "500 × $4 = $2,000. The top of the range, reachable for finance or tech content with an advertiser-dense audience and full ad formats."
+        }
+      ]
+    },
+    {
+      "id": "shorts",
+      "title": "Shorts: a different basis entirely",
+      "body": "None of the numbers above apply to YouTube Shorts. Shorts revenue is not driven by ad impressions on your video; it runs on a pool-based system measured in engaged views — views that meet a minimum engagement threshold — rather than raw views, and creators receive a 45% share of the allocated pool rather than the long-form arrangement. The practical consequence is that Shorts RPM is far below long-form RPM, so a per-view figure calculated for a long video overstates what the same view count earns on Shorts. This is the most common error in earnings estimates, and it is why this site keeps the two formats in separate lanes: the calculator on the homepage estimates long-form videos and Shorts on their own bases, so a vertical short is never priced as if it were a ten-minute video."
+    },
+    {
+      "id": "run-your-estimate",
+      "title": "Run your own numbers",
+      "body": "Ranges and tables are a starting point; your channel's RPM is what pays. Paste a video URL into the YouTube Money Calculator on the homepage and it pulls the view data for you — no manual entry — then returns an estimated daily and monthly range in your currency, with the source and observation date shown for every number. Long-form and Shorts are estimated on their own bases, and the method behind each figure is stated beside the result so you can check it."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much does YouTube pay per 1,000 views?",
+      "answer": "Per 1,000 views, the pay is your RPM — typically about $0.25 to $4 depending on niche, audience location and ad formats, as set out at the top of this page. The worked examples table converts any view count at any point in that range, and the homepage calculator applies it to your own video."
+    },
+    {
+      "question": "How much does YouTube pay per view by niche?",
+      "answer": "Niche sets where in the RPM range your channel lands. Finance and technology content earns toward the top, because advertisers bid heavily to reach viewers of spending-related topics; entertainment and vlog content earns toward the bottom. The same view count can differ several times over between those ends — see the $0.25 and $4 rows in the worked examples."
+    },
+    {
+      "question": "How much does YouTube pay for 1,000 views on a small channel?",
+      "answer": "Channel size does not change the rate — a small accepted channel earns the same RPM per 1,000 views as a large one in the same niche and market. What small channels lack is volume, so the same RPM produces smaller totals. The requirements to meet first are YouTube Partner Program eligibility: before acceptance, RPM does not apply and the views earn nothing."
+    },
+    {
+      "question": "How does average engagement rate affect the estimate?",
+      "answer": "Engagement affects the estimate indirectly rather than through a separate rate. On long-form videos, videos that hold viewers longer carry more ad opportunities, which lifts RPM; on Shorts, only engaged views count toward the revenue pool, so engagement directly decides which views are paid at all. An estimate built on raw views alone will drift high for weak-engagement content — which is why this site separates Shorts from long-form and shows its method next to every result."
+    }
+  ]
+}

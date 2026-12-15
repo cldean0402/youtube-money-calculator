@@ -154,9 +154,24 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-15"
+    },
+    {
+      "path": "/how-much-does-youtube-pay-per-view/",
+      "contentKey": "how-much-does-youtube-pay-per-view",
+      "role": "guide",
+      "title": "How Much Does YouTube Pay Per View? RPM Explained",
+      "description": "YouTube typically pays $0.25–$4 per 1,000 views depending on niche, audience country and ad formats. See worked per-view examples and estimate your own earnings.",
+      "index": true,
+      "navLabel": "Pay per view",
+      "lastModified": "2026-12-15",
+      "canonical": "/how-much-does-youtube-pay-per-view/"
     }
   ],
   "nav": [
+    {
+      "label": "Pay per view",
+      "href": "/how-much-does-youtube-pay-per-view/"
+    },
     {
       "label": "Contact",
       "href": "/contact/"
@@ -763,6 +778,10 @@
         {
           "label": "Money Calculator",
           "href": "/"
+        },
+        {
+          "label": "Pay per view",
+          "href": "/how-much-does-youtube-pay-per-view/"
         },
         {
           "label": "Contact",
