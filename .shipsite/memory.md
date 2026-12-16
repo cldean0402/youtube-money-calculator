@@ -17,6 +17,7 @@ _(none yet)_
 - 2026-12-15 · Maker chose build: No source change is needed — all fixes (EarningsTool runLookup, backend/video-stats.mjs secret name, 404 header contrast, /contact #what-to-write anchor) are ve — why: The build-check failure is not a product defect: the full shipsite-check passes on the working copy and every fix is committed. The failure is purely git plumbing — a stray manual push (turn 1) left the remote task branch at 6fd18c8, a desc (from run_1e123de9-43f)
 
 ## Open issues
+- 2026-12-16 · route-1 jtbd-e2e (estimate, yt-earnings-estimator) vs the frozen acceptance patch: with the owner's YouTube Data API key unbound (prd §7 owner list) the backend contract freezes 503 and the prd patch makes the link sample expect the degraded error state, bu — why: strategy.md:691 prescribes reporting the platform problem on recurrence instead of another code fix; the only real fix is the owner binding the key (prd.md §7, owner list); interim repair bundles real public stats for the spec sample video (from run_ff365ff4-7bc)
 - 2026-12-15 · QA keeps finding: route-1:jtbd-e2e-failed:estimate:yt-earnings-estimator:tool_primary_action_wait_failed:surface=present,state=idle,action=missing;visibility=visible:Waiting failed: 5000ms exceeded — fix: add data-jtbd-a — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_84a99e71-f98-infra-qa)
 
 ## Lessons

@@ -55,6 +55,20 @@ const SAMPLE_STATS: Stats = {
   is_short: false,
 };
 
+/** Real public videos whose stats are bundled, so the one-click examples still estimate when the lookup is not connected (figures read Dec 2026). */
+const BUNDLED_STATS: Record<string, Stats> = {
+  [SAMPLE_ID]: SAMPLE_STATS,
+  jNQXAC9IVRw: {
+    video_id: "jNQXAC9IVRw",
+    title: "Me at the zoo",
+    channel: "Jawed",
+    views: 451000000,
+    likes: 20190000,
+    duration_seconds: 19,
+    is_short: false,
+  },
+};
+
 const smallUsd = (v: number) => (v > 0 && v < 1 ? `$${v.toFixed(2)}` : formatUsd(v));
 const fill = (template: string, low: string, high: string) =>
   template.replace("{low}", low).replace("{high}", high);
@@ -147,14 +161,15 @@ export default function EarningsTool({ strings }: { strings: UiStrings }) {
       track("task_complete", {});
       return true;
     }
-    if (status === 503 && id === SAMPLE_ID) {
-      // The demo example keeps working without the connected lookup: its stats are bundled.
-      const isShort = Boolean(SAMPLE_STATS.is_short);
-      const niche = detectNiche(`${SAMPLE_STATS.title} ${SAMPLE_STATS.channel ?? ""}`);
-      const rate = estimateRange(SAMPLE_STATS.views, niche, isShort);
+    const bundled = status === 503 ? BUNDLED_STATS[id] : undefined;
+    if (bundled) {
+      // Real examples keep working without the connected lookup: their public stats are bundled.
+      const isShort = Boolean(bundled.is_short) || (bundled.duration_seconds > 0 && bundled.duration_seconds <= 60);
+      const niche = detectNiche(`${bundled.title} ${bundled.channel ?? ""}`);
+      const rate = estimateRange(bundled.views, niche, isShort);
       const format = isShort ? strings.formatWordShort : strings.formatWordLong;
-      setMetaFor(SAMPLE_STATS.title, SAMPLE_STATS.channel ?? "", SAMPLE_STATS.views, SAMPLE_STATS.likes ?? 0, SAMPLE_STATS.duration_seconds, niche.name, format, false);
-      setResult(buildResult(SAMPLE_STATS.views, rate, isShort));
+      setMetaFor(bundled.title, bundled.channel ?? "", bundled.views, bundled.likes ?? 0, bundled.duration_seconds, niche.name, format, false);
+      setResult(buildResult(bundled.views, rate, isShort));
       setState("success");
       track("task_complete", {});
       return true;
